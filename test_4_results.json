@@ -1,0 +1,68 @@
+{
+  "final_result": {
+    "winning_system": "SpaCy-KNN",
+    "winning_answer": {
+      "topic": "Water intake",
+      "content": "The general recommendation is to drink about eight 8-ounce glasses of water per day, which is roughly 2 liters. However, individual needs can vary based on factors like activity level, climate, and overall health."
+    },
+    "winning_score": "0.7593956",
+    "spacy_result": {
+      "system_name": "SpaCy-KNN",
+      "model_type": "spacy",
+      "best_answer": {
+        "topic": "Water intake",
+        "content": "The general recommendation is to drink about eight 8-ounce glasses of water per day, which is roughly 2 liters. However, individual needs can vary based on factors like activity level, climate, and overall health."
+      },
+      "combined_score": "0.7593956",
+      "topic_score": "0.6392565",
+      "content_score": "0.83948827",
+      "processing_time": 9.244863510131836,
+      "user_input": "How much water should I drink daily?",
+      "metadata": {
+        "model_name": "en_core_web_lg",
+        "embedding_dimensions": 300,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:38:18.068553"
+      }
+    },
+    "sbert_result": {
+      "system_name": "SBERT-KNN",
+      "model_type": "sbert",
+      "best_answer": {
+        "topic": "Water intake",
+        "content": "The general recommendation is to drink about eight 8-ounce glasses of water per day, which is roughly 2 liters. However, individual needs can vary based on factors like activity level, climate, and overall health."
+      },
+      "combined_score": "0.6373461",
+      "topic_score": "0.42585218",
+      "content_score": "0.778342",
+      "processing_time": 15.696166038513184,
+      "user_input": "How much water should I drink daily?",
+      "metadata": {
+        "model_name": "all-MiniLM-L6-v2",
+        "embedding_dimensions": 384,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:38:24.513621"
+      }
+    },
+    "comparison_metadata": {
+      "score_difference": "0.12204951",
+      "spacy_faster": true,
+      "speed_difference": 6.451302528381348,
+      "both_found_same_answer": true,
+      "comparison_timestamp": "2025-08-24T16:38:24.516423",
+      "total_systems_compared": 2
+    },
+    "total_processing_time": 15.698313236236572
+  },
+  "export_metadata": {
+    "export_timestamp": "2025-08-24T16:38:24.519394",
+    "filename": "test_4_results.json",
+    "version": "2.0",
+    "systems_compared": [
+      "SpaCy-KNN",
+      "SBERT-KNN"
+    ]
+  }
+}

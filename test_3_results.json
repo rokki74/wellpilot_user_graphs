@@ -1,0 +1,68 @@
+{
+  "final_result": {
+    "winning_system": "SpaCy-KNN",
+    "winning_answer": {
+      "question": "Sleep quality",
+      "content": "To improve sleep quality, establish a consistent sleep schedule, create a relaxing bedtime routine, make sure your bedroom is dark and cool, and avoid caffeine and large meals before bed."
+    },
+    "winning_score": "0.71736753",
+    "spacy_result": {
+      "system_name": "SpaCy-KNN",
+      "model_type": "spacy",
+      "best_answer": {
+        "question": "Sleep quality",
+        "content": "To improve sleep quality, establish a consistent sleep schedule, create a relaxing bedtime routine, make sure your bedroom is dark and cool, and avoid caffeine and large meals before bed."
+      },
+      "combined_score": "0.71736753",
+      "topic_score": "0.62027943",
+      "content_score": "0.78209287",
+      "processing_time": 12.430959463119507,
+      "user_input": "I'm having trouble sleeping at night",
+      "metadata": {
+        "model_name": "en_core_web_lg",
+        "embedding_dimensions": 300,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:38:01.664658"
+      }
+    },
+    "sbert_result": {
+      "system_name": "SBERT-KNN",
+      "model_type": "sbert",
+      "best_answer": {
+        "question": "Sleep quality",
+        "content": "To improve sleep quality, establish a consistent sleep schedule, create a relaxing bedtime routine, make sure your bedroom is dark and cool, and avoid caffeine and large meals before bed."
+      },
+      "combined_score": "0.5546167",
+      "topic_score": "0.5011519",
+      "content_score": "0.5902598",
+      "processing_time": 18.51957941055298,
+      "user_input": "I'm having trouble sleeping at night",
+      "metadata": {
+        "model_name": "all-MiniLM-L6-v2",
+        "embedding_dimensions": 384,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:38:07.751675"
+      }
+    },
+    "comparison_metadata": {
+      "score_difference": "0.16275084",
+      "spacy_faster": true,
+      "speed_difference": 6.088619947433472,
+      "both_found_same_answer": true,
+      "comparison_timestamp": "2025-08-24T16:38:07.760932",
+      "total_systems_compared": 2
+    },
+    "total_processing_time": 18.52454948425293
+  },
+  "export_metadata": {
+    "export_timestamp": "2025-08-24T16:38:07.789371",
+    "filename": "test_3_results.json",
+    "version": "2.0",
+    "systems_compared": [
+      "SpaCy-KNN",
+      "SBERT-KNN"
+    ]
+  }
+}

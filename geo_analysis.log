@@ -1,0 +1,35 @@
+2025-09-02 19:23:32,071 - httpx - INFO - HTTP Request: GET https://api.openweathermap.org/data/2.5/weather?lat=1.2921&lon=36.8219&appid=a1be9a65c50d7698d2561d3d1e3225df "HTTP/1.1 200 OK"
+2025-09-02 19:23:32,110 - radiii_info - INFO - ======== WEATHER INFORMATION ==================
+2025-09-02 19:23:32,116 - radiii_info - INFO - {
+    "temperature_celsius": 23.06,
+    "feels_like_celsius": 23.12,
+    "humidity": 65,
+    "pressure": 1014,
+    "sea_level": 1014,
+    "ground_level": 882,
+    "visibility": 10000,
+    "wind_speed": 2.18,
+    "cloud_description": "overcast clouds",
+    "coordinates": {
+        "lon": 36.8219,
+        "lat": 1.2921
+    },
+    "name": "Maralal",
+    "timezone": 10800
+}
+2025-09-02 19:23:32,130 - radiii_info - INFO - Error: The file 'GeoFraming_data_cleaned_output.json' does not exist.
+2025-09-02 19:23:32,159 - radiii_info - INFO - ======== GEOCODING DATA ==================
+2025-09-02 19:23:32,172 - radiii_info - INFO - []
+2025-09-02 20:05:01,991 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 20:22:57,889 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 20:26:12,065 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 20:28:03,566 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 20:38:50,858 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 20:38:51,528 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 400 Bad Request"
+2025-09-02 20:41:09,700 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 20:41:09,916 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 400 Bad Request"
+2025-09-02 20:41:10,116 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 400 Bad Request"
+2025-09-02 21:08:23,535 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 21:13:54,614 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 21:18:29,058 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-02 21:18:54,940 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"

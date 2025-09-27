@@ -1,0 +1,68 @@
+{
+  "final_result": {
+    "winning_system": "SpaCy-KNN",
+    "winning_answer": {
+      "topic": "Heart attack",
+      "content": "Warning signs of a heart attack can include chest pain or discomfort, shortness of breath, pain in the arms, back, neck, or jaw, and feeling lightheaded or nauseous. If you experience these symptoms, seek immediate medical help."
+    },
+    "winning_score": "0.8243686",
+    "spacy_result": {
+      "system_name": "SpaCy-KNN",
+      "model_type": "spacy",
+      "best_answer": {
+        "topic": "Heart attack",
+        "content": "Warning signs of a heart attack can include chest pain or discomfort, shortness of breath, pain in the arms, back, neck, or jaw, and feeling lightheaded or nauseous. If you experience these symptoms, seek immediate medical help."
+      },
+      "combined_score": "0.8243686",
+      "topic_score": "0.77172744",
+      "content_score": "0.8594626",
+      "processing_time": 10.070934295654297,
+      "user_input": "What are the signs of a heart attack?",
+      "metadata": {
+        "model_name": "en_core_web_lg",
+        "embedding_dimensions": 300,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:38:35.623293"
+      }
+    },
+    "sbert_result": {
+      "system_name": "SBERT-KNN",
+      "model_type": "sbert",
+      "best_answer": {
+        "topic": "Heart attack",
+        "content": "Warning signs of a heart attack can include chest pain or discomfort, shortness of breath, pain in the arms, back, neck, or jaw, and feeling lightheaded or nauseous. If you experience these symptoms, seek immediate medical help."
+      },
+      "combined_score": "0.7374445",
+      "topic_score": "0.65279007",
+      "content_score": "0.79388076",
+      "processing_time": 17.811444759368896,
+      "user_input": "What are the signs of a heart attack?",
+      "metadata": {
+        "model_name": "all-MiniLM-L6-v2",
+        "embedding_dimensions": 384,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:38:43.354827"
+      }
+    },
+    "comparison_metadata": {
+      "score_difference": "0.086924076",
+      "spacy_faster": true,
+      "speed_difference": 7.7405104637146,
+      "both_found_same_answer": true,
+      "comparison_timestamp": "2025-08-24T16:38:43.358115",
+      "total_systems_compared": 2
+    },
+    "total_processing_time": 17.814123392105103
+  },
+  "export_metadata": {
+    "export_timestamp": "2025-08-24T16:38:43.363739",
+    "filename": "test_5_results.json",
+    "version": "2.0",
+    "systems_compared": [
+      "SpaCy-KNN",
+      "SBERT-KNN"
+    ]
+  }
+}

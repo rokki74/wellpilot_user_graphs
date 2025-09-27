@@ -1,0 +1,126 @@
+{
+  "search_metadata": {
+    "id": "68bc7af7e6590e1e1a28246b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/9fd0d4cdfc1b30ab/68bc7af7e6590e1e1a28246b.json",
+    "pixel_position_endpoint": "https://serpapi.com/searches/9fd0d4cdfc1b30ab/68bc7af7e6590e1e1a28246b.json_with_pixel_position",
+    "created_at": "2025-09-06 18:18:31 UTC",
+    "processed_at": "2025-09-06 18:18:31 UTC",
+    "google_url": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+ere+advantages+of+supervised+ones%3F&oq=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+ere+advantages+of+supervised+ones%3F&hl=en&gl=us&num=1&sourceid=chrome&ie=UTF-8",
+    "raw_html_file": "https://serpapi.com/searches/9fd0d4cdfc1b30ab/68bc7af7e6590e1e1a28246b.html",
+    "total_time_taken": 1.56
+  },
+  "search_parameters": {
+    "engine": "google",
+    "q": "exercise at home or in natural environment is disadvantageous what ere advantages of supervised ones?",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "num": "1",
+    "device": "desktop"
+  },
+  "search_information": {
+    "query_displayed": "exercise at home or in natural environment is disadvantageous what ere advantages of supervised ones?",
+    "total_results": 24200000,
+    "time_taken_displayed": 0.6,
+    "organic_results_state": "Some results for exact spelling but showing fixed spelling",
+    "spelling_fix": "exercise at home or in natural environment is disadvantageous what are advantages of supervised ones?",
+    "showing_results_for": "exercise at home or in natural environment is disadvantageous what are advantages of supervised ones?"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Supervised Versus Home Exercise Training Programs on ...",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5181995/",
+      "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://pmc.ncbi.nlm.nih.gov/articles/PMC5181995/&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQFnoECCMQAQ",
+      "displayed_link": "https://pmc.ncbi.nlm.nih.gov › articles › PMC5181995",
+      "author": "by EF Youssef",
+      "snippet": "Both the supervised and home exercise training programs significantly increased balance performance. The supervised program was superior to the home program in ...",
+      "snippet_highlighted_words": [
+        "significantly increased balance performance"
+      ],
+      "source": "National Institutes of Health (NIH) | (.gov)"
+    }
+  ],
+  "related_searches": [
+    {
+      "block_position": 1,
+      "query": "The benefits of outdoor exercise for physical and mental health",
+      "link": "https://www.google.com/search?num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&q=The+benefits+of+outdoor+exercise+for+physical+and+mental+health&sa=X&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ1QJ6BAgdEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=The+benefits+of+outdoor+exercise+for+physical+and+mental+health"
+    },
+    {
+      "block_position": 1,
+      "query": "Is it better to workout outside or inside",
+      "link": "https://www.google.com/search?num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&q=Is+it+better+to+workout+outside+or+inside&sa=X&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ1QJ6BAgiEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=Is+it+better+to+workout+outside+or+inside"
+    },
+    {
+      "block_position": 1,
+      "query": "Explain the value of reflective practice",
+      "link": "https://www.google.com/search?num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&q=Explain+the+value+of+reflective+practice&sa=X&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ1QJ6BAggEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=Explain+the+value+of+reflective+practice"
+    },
+    {
+      "block_position": 1,
+      "query": "Negative effects of exercise on the brain",
+      "link": "https://www.google.com/search?num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&q=Negative+effects+of+exercise+on+the+brain&sa=X&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ1QJ6BAghEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=Negative+effects+of+exercise+on+the+brain"
+    },
+    {
+      "block_position": 1,
+      "query": "Nature exercise effects",
+      "link": "https://www.google.com/search?num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&q=Nature+exercise+effects&sa=X&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ1QJ6BAgeEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=Nature+exercise+effects"
+    },
+    {
+      "block_position": 1,
+      "query": "How does exercise impact the brain",
+      "link": "https://www.google.com/search?num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&q=How+does+exercise+impact+the+brain&sa=X&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ1QJ6BAgfEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=How+does+exercise+impact+the+brain"
+    },
+    {
+      "block_position": 1,
+      "query": "Exercising is good for the brain but exercising outside is potentially better",
+      "link": "https://www.google.com/search?num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&q=Exercising+is+good+for+the+brain+but+exercising+outside+is+potentially+better&sa=X&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ1QJ6BAgbEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=Exercising+is+good+for+the+brain+but+exercising+outside+is+potentially+better"
+    },
+    {
+      "block_position": 1,
+      "query": "Health benefits of outdoor exercise health benefits of outdoor exercise",
+      "link": "https://www.google.com/search?num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&q=Health+benefits+of+outdoor+exercise+health+benefits+of+outdoor+exercise&sa=X&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ1QJ6BAgcEAE",
+      "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=Health+benefits+of+outdoor+exercise+health+benefits+of+outdoor+exercise"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=1&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8NMDegQICBAW",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=1&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAE",
+      "3": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=2&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAG",
+      "4": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=3&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAI",
+      "5": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=4&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAK",
+      "6": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=5&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAM",
+      "7": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=6&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAO",
+      "8": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=7&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAQ",
+      "9": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=8&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAS",
+      "10": "https://www.google.com/search?q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones?&num=1&sca_esv=0d75eb938edb70a5&hl=en&gl=us&ei=-Hq8aKO7F93Dp84PtdbE0AM&start=9&sa=N&sstk=Ac65TH43Nk2kgY3PT8nb0gfIRoq1LAKEPNiRsvnJ-2zmJTKIrcvu6wkng_6kqbcW04fjkjwN_ayFbUbvhNqVS6P6a3s-_2OMBhGC5A&ved=2ahUKEwijl4Lb38SPAxXd4ckDHTUrEToQ8tMDegQICBAU"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=1",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=1",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=1",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=2",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=3",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=4",
+      "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=5",
+      "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=6",
+      "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=7",
+      "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=8",
+      "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&num=1&q=exercise+at+home+or+in+natural+environment+is+disadvantageous+what+are+advantages+of+supervised+ones%3F&start=9"
+    }
+  }
+}

@@ -1,0 +1,4626 @@
+[
+    {
+        "text": "How can I reduce stress?",
+        "label": 0
+    },
+    {
+        "text": "What foods help with weight loss?",
+        "label": 2
+    },
+    {
+        "text": "Best exercises for building muscle?",
+        "label": 1
+    },
+    {
+        "text": "Could you advise me on how to stay happy!",
+        "label": 0
+    },
+    {
+        "text": "So is swimming good for muscles?",
+        "label": 1
+    },
+    {
+        "text": "I need to eat healthy",
+        "label": 2
+    },
+    {
+        "text": "Who won the football match yesterday?",
+        "label": 3
+    },
+    {
+        "text": "Tell me a joke",
+        "label": 3
+    },
+    {
+        "text": "What's the weather today?",
+        "label": 3
+    },
+    {
+        "text": "Could you advise me on how to stay happy!",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for managing anxiety?",
+        "label": 0
+    },
+    {
+        "text": "Is meditation useful for mental health?",
+        "label": 0
+    },
+    {
+        "text": "How do I cope with loneliness?",
+        "label": 0
+    },
+    {
+        "text": "How to improve my mood naturally?",
+        "label": 0
+    },
+    {
+        "text": "What foods help with weight loss?",
+        "label": 2
+    },
+    {
+        "text": "I need to eat healthy",
+        "label": 2
+    },
+    {
+        "text": "Are avocados good for you?",
+        "label": 2
+    },
+    {
+        "text": "How much protein should I eat daily?",
+        "label": 2
+    },
+    {
+        "text": "What should a vegan eat for calcium?",
+        "label": 2
+    },
+    {
+        "text": "Healthiest breakfast options?",
+        "label": 2
+    },
+    {
+        "text": "Best exercises for building muscle?",
+        "label": 1
+    },
+    {
+        "text": "So is swimming good for muscles?",
+        "label": 1
+    },
+    {
+        "text": "How many steps should I take each day?",
+        "label": 1
+    },
+    {
+        "text": "Workout routines for beginners?",
+        "label": 1
+    },
+    {
+        "text": "What is the best way to get fit fast?",
+        "label": 1
+    },
+    {
+        "text": "Benefits of strength training?",
+        "label": 1
+    },
+    {
+        "text": "Who won the football match yesterday?",
+        "label": 3
+    },
+    {
+        "text": "Tell me a joke",
+        "label": 3
+    },
+    {
+        "text": "What's the weather today?",
+        "label": 3
+    },
+    {
+        "text": "Translate this sentence into French",
+        "label": 3
+    },
+    {
+        "text": "Play my favorite song",
+        "label": 3
+    },
+    {
+        "text": "Book a table at the restaurant",
+        "label": 3
+    },
+    {
+        "text": "how do i relieve stress",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "i need nice breakfast",
+        "label": "nutrition"
+    },
+    {
+        "text": "is running good?",
+        "label": "physical fitness"
+    },
+    {
+        "text": "how do i reduce fats",
+        "label": "nutrition"
+    },
+    {
+        "text": "i need a psychiatrists",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "y",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "how to eat healthy",
+        "label": "nutrition"
+    },
+    {
+        "text": "is there food that can help with my stomach lining?",
+        "label": "nutrition"
+    },
+    {
+        "text": "how do i prevent anxiety",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "could you advice me on how to stay happy!",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "how can i socialize with friends",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "is it scientifically true that i walking can help refresh our minds",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "so what is the best meal for lunch time",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "why is it that i often feel sad",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "why is it that i often feel sad?",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "i feel sad",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "i am happy",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "i am hungry",
+        "label": "nutrition"
+    },
+    {
+        "text": "i need to eat healthy",
+        "label": "nutrition"
+    },
+    {
+        "text": "why do people become sad",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "have you eaten?",
+        "label": "nutrition"
+    },
+    {
+        "text": "why? you need to eat",
+        "label": "nutrition"
+    },
+    {
+        "text": "so is swimming good for muscles?",
+        "label": "physical fitness"
+    },
+    {
+        "text": "now we are out of time, im am so stressed",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "i am stressed",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "i need to go for hiking",
+        "label": "physical fitness"
+    },
+    {
+        "text": "are you sad",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "are you happy",
+        "label": "mental wellbeing"
+    },
+    {
+        "text": "How can I stop overthinking every night?",
+        "label": 0
+    },
+    {
+        "text": "Ways to relax before going to sleep?",
+        "label": 0
+    },
+    {
+        "text": "How do I stay positive when everything feels hard?",
+        "label": 0
+    },
+    {
+        "text": "What are some simple habits to boost my mood?",
+        "label": 0
+    },
+    {
+        "text": "Can meditation help me manage stress at work?",
+        "label": 0
+    },
+    {
+        "text": "How to cope with loneliness when living alone?",
+        "label": 0
+    },
+    {
+        "text": "Best daily routines for better mental health?",
+        "label": 0
+    },
+    {
+        "text": "How do I handle panic attacks naturally?",
+        "label": 0
+    },
+    {
+        "text": "Tips for building confidence and self-esteem?",
+        "label": 0
+    },
+    {
+        "text": "What can I do to prevent burnout at work?",
+        "label": 0
+    },
+    {
+        "text": "How to stay calm before an important presentation?",
+        "label": 0
+    },
+    {
+        "text": "What hobbies are good for reducing anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How do I improve focus when my mind feels cloudy?",
+        "label": 0
+    },
+    {
+        "text": "What are grounding techniques for stress relief?",
+        "label": 0
+    },
+    {
+        "text": "How can I deal with constant worrying?",
+        "label": 0
+    },
+    {
+        "text": "Best way to start journaling for mental health?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop comparing myself to others?",
+        "label": 0
+    },
+    {
+        "text": "What affirmations actually work for happiness?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more motivated every morning?",
+        "label": 0
+    },
+    {
+        "text": "Ways to cope with grief after losing someone?",
+        "label": 0
+    },
+    {
+        "text": "How do I practice mindfulness daily?",
+        "label": 0
+    },
+    {
+        "text": "What are some breathing exercises for relaxation?",
+        "label": 0
+    },
+    {
+        "text": "How do I become more emotionally resilient?",
+        "label": 0
+    },
+    {
+        "text": "What strategies help reduce social anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel happier with small daily habits?",
+        "label": 0
+    },
+    {
+        "text": "Best podcasts for improving mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How do I detach from negative thoughts?",
+        "label": 0
+    },
+    {
+        "text": "What are tips for staying hopeful during tough times?",
+        "label": 0
+    },
+    {
+        "text": "How to avoid feeling overwhelmed by small tasks?",
+        "label": 0
+    },
+    {
+        "text": "How can gratitude journals make me happier?",
+        "label": 0
+    },
+    {
+        "text": "Best self-care practices for weekends?",
+        "label": 0
+    },
+    {
+        "text": "How to stop procrastinating when anxious?",
+        "label": 0
+    },
+    {
+        "text": "Can yoga help improve my mood?",
+        "label": 0
+    },
+    {
+        "text": "How to create a calming bedtime routine?",
+        "label": 0
+    },
+    {
+        "text": "What music is best for relaxation?",
+        "label": 0
+    },
+    {
+        "text": "How to avoid emotional exhaustion?",
+        "label": 0
+    },
+    {
+        "text": "What are quick stress relief methods at work?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more connected with others?",
+        "label": 0
+    },
+    {
+        "text": "How do I balance my emotions better?",
+        "label": 0
+    },
+    {
+        "text": "How can I stop feeling so restless?",
+        "label": 0
+    },
+    {
+        "text": "What daily practices help reduce anxiety long term?",
+        "label": 0
+    },
+    {
+        "text": "How do I overcome fear of failure?",
+        "label": 0
+    },
+    {
+        "text": "How can I increase patience in daily life?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more peaceful in the mornings?",
+        "label": 0
+    },
+    {
+        "text": "What small steps help me avoid negativity?",
+        "label": 0
+    },
+    {
+        "text": "How do I boost my self-worth naturally?",
+        "label": 0
+    },
+    {
+        "text": "What is the best way to let go of past mistakes?",
+        "label": 0
+    },
+    {
+        "text": "How to develop more compassion for myself?",
+        "label": 0
+    },
+    {
+        "text": "How to regain motivation after feeling down?",
+        "label": 0
+    },
+    {
+        "text": "What are calming bedtime rituals for better sleep?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop being so hard on myself?",
+        "label": 0
+    },
+    {
+        "text": "What small acts of kindness can I do daily?",
+        "label": 0
+    },
+    {
+        "text": "How do I reduce racing thoughts at night?",
+        "label": 0
+    },
+    {
+        "text": "Best morning habits to set a positive tone?",
+        "label": 0
+    },
+    {
+        "text": "How do I become more grateful?",
+        "label": 0
+    },
+    {
+        "text": "Can spending time in nature improve mood?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop dwelling on the past?",
+        "label": 0
+    },
+    {
+        "text": "Best way to reset after a stressful week?",
+        "label": 0
+    },
+    {
+        "text": "How do I stay emotionally stable during conflicts?",
+        "label": 0
+    },
+    {
+        "text": "How can I forgive myself for mistakes?",
+        "label": 0
+    },
+    {
+        "text": "What rituals help reduce anxiety in the morning?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop taking things personally?",
+        "label": 0
+    },
+    {
+        "text": "How can laughter improve mental health?",
+        "label": 0
+    },
+    {
+        "text": "What role does gratitude play in happiness?",
+        "label": 0
+    },
+    {
+        "text": "How do I set healthier boundaries with people?",
+        "label": 0
+    },
+    {
+        "text": "What are quick relaxation techniques?",
+        "label": 0
+    },
+    {
+        "text": "How can deep breathing calm my mind?",
+        "label": 0
+    },
+    {
+        "text": "How do I control anger more effectively?",
+        "label": 0
+    },
+    {
+        "text": "How can volunteering boost mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "What is the role of kindness in happiness?",
+        "label": 0
+    },
+    {
+        "text": "How can I live more mindfully?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop worrying about the future?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the best way to create a gratitude habit?",
+        "label": 0
+    },
+    {
+        "text": "How can I reduce stress during exams?",
+        "label": 0
+    },
+    {
+        "text": "How do I feel more hopeful when life is tough?",
+        "label": 0
+    },
+    {
+        "text": "What techniques help with emotional regulation?",
+        "label": 0
+    },
+    {
+        "text": "How to stop self-doubt from controlling me?",
+        "label": 0
+    },
+    {
+        "text": "How can I recharge after social events?",
+        "label": 0
+    },
+    {
+        "text": "How to build resilience in stressful jobs?",
+        "label": 0
+    },
+    {
+        "text": "What role does journaling play in healing?",
+        "label": 0
+    },
+    {
+        "text": "How to manage emotions during arguments?",
+        "label": 0
+    },
+    {
+        "text": "How can I stop replaying conversations in my head?",
+        "label": 0
+    },
+    {
+        "text": "What are best books for improving positivity?",
+        "label": 0
+    },
+    {
+        "text": "How can I train my brain to think positively?",
+        "label": 0
+    },
+    {
+        "text": "How do I deal with constant mental fatigue?",
+        "label": 0
+    },
+    {
+        "text": "What are good relaxation practices for evenings?",
+        "label": 0
+    },
+    {
+        "text": "How can I build a consistent meditation habit?",
+        "label": 0
+    },
+    {
+        "text": "What role does gratitude play in healing?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop perfectionism from stressing me?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the link between optimism and health?",
+        "label": 0
+    },
+    {
+        "text": "How can I improve my emotional awareness?",
+        "label": 0
+    },
+    {
+        "text": "How do I stay calm in unpredictable situations?",
+        "label": 0
+    },
+    {
+        "text": "How to reset my mood when I feel low?",
+        "label": 0
+    },
+    {
+        "text": "What apps are good for mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How to create a stress-free morning routine?",
+        "label": 0
+    },
+    {
+        "text": "What practices help with self-acceptance?",
+        "label": 0
+    },
+    {
+        "text": "How can I avoid negative influences?",
+        "label": 0
+    },
+    {
+        "text": "How to stay mentally strong under pressure?",
+        "label": 0
+    },
+    {
+        "text": "What are the benefits of gratitude journals?",
+        "label": 0
+    },
+    {
+        "text": "How can I improve self-compassion daily?",
+        "label": 0
+    },
+    {
+        "text": "How do I overcome feelings of worthlessness?",
+        "label": 0
+    },
+    {
+        "text": "How can I detach from toxic people?",
+        "label": 0
+    },
+    {
+        "text": "What is the best way to quiet a busy mind?",
+        "label": 0
+    },
+    {
+        "text": "How to stay hopeful during recovery?",
+        "label": 0
+    },
+    {
+        "text": "How do I build optimism step by step?",
+        "label": 0
+    },
+    {
+        "text": "What are calming hobbies for anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How do I shift my focus away from stress?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the role of nature in reducing stress?",
+        "label": 0
+    },
+    {
+        "text": "How do I manage fear during uncertainty?",
+        "label": 0
+    },
+    {
+        "text": "How can gratitude meditation improve happiness?",
+        "label": 0
+    },
+    {
+        "text": "What are some fun activities that reduce stress?",
+        "label": 0
+    },
+    {
+        "text": "How can I reframe negative experiences?",
+        "label": 0
+    },
+    {
+        "text": "How do I accept things I cannot control?",
+        "label": 0
+    },
+    {
+        "text": "What are effective strategies to stop worrying?",
+        "label": 0
+    },
+    {
+        "text": "How to bring more joy into my day?",
+        "label": 0
+    },
+    {
+        "text": "How can gratitude transform my mindset?",
+        "label": 0
+    },
+    {
+        "text": "How do I stay calm when plans change?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the impact of smiling on wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How can I simplify my life to reduce stress?",
+        "label": 0
+    },
+    {
+        "text": "How to regain positivity after setbacks?",
+        "label": 0
+    },
+    {
+        "text": "What role does creativity play in healing?",
+        "label": 0
+    },
+    {
+        "text": "How can I stop guilt from overwhelming me?",
+        "label": 0
+    },
+    {
+        "text": "How do I calm myself before bed?",
+        "label": 0
+    },
+    {
+        "text": "How to prevent emotional burnout?",
+        "label": 0
+    },
+    {
+        "text": "What are habits of mentally strong people?",
+        "label": 0
+    },
+    {
+        "text": "How can kindness improve mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "What strategies help with mental clarity?",
+        "label": 0
+    },
+    {
+        "text": "How to create a relaxing space at home?",
+        "label": 0
+    },
+    {
+        "text": "How can I deal with rejection better?",
+        "label": 0
+    },
+    {
+        "text": "What are small wins to celebrate daily?",
+        "label": 0
+    },
+    {
+        "text": "How to find calm during uncertainty?",
+        "label": 0
+    },
+    {
+        "text": "How do I feel lighter emotionally?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the best way to manage daily stress?",
+        "label": 0
+    },
+    {
+        "text": "How to stop worrying about things I can\u2019t change?",
+        "label": 0
+    },
+    {
+        "text": "How can I enjoy the present more?",
+        "label": 0
+    },
+    {
+        "text": "What are positive rituals for mornings?",
+        "label": 0
+    },
+    {
+        "text": "How to avoid burnout while studying?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the link between kindness and joy?",
+        "label": 0
+    },
+    {
+        "text": "How do I relax my mind quickly?",
+        "label": 0
+    },
+    {
+        "text": "How can I reduce exam stress naturally?",
+        "label": 0
+    },
+    {
+        "text": "What are mindful eating habits?",
+        "label": 0
+    },
+    {
+        "text": "How to boost positivity through gratitude?",
+        "label": 0
+    },
+    {
+        "text": "What role do friends play in wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more balanced emotionally?",
+        "label": 0
+    },
+    {
+        "text": "How to manage overthinking at work?",
+        "label": 0
+    },
+    {
+        "text": "What practices help reduce daily worries?",
+        "label": 0
+    },
+    {
+        "text": "How can I train my brain to relax?",
+        "label": 0
+    },
+    {
+        "text": "How do I make time for self-care?",
+        "label": 0
+    },
+    {
+        "text": "What is the power of smiling daily?",
+        "label": 0
+    },
+    {
+        "text": "How can I be kinder to myself?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop worrying at bedtime?",
+        "label": 0
+    },
+    {
+        "text": "What daily gratitude rituals work best?",
+        "label": 0
+    },
+    {
+        "text": "How to overcome constant stress?",
+        "label": 0
+    },
+    {
+        "text": "What hobbies bring joy and peace?",
+        "label": 0
+    },
+    {
+        "text": "How to reset my emotions after stress?",
+        "label": 0
+    },
+    {
+        "text": "What are practical steps for calmness?",
+        "label": 0
+    },
+    {
+        "text": "How can I manage emotions better?",
+        "label": 0
+    },
+    {
+        "text": "How do I avoid spiraling thoughts?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the best way to cultivate gratitude?",
+        "label": 0
+    },
+    {
+        "text": "How to find joy in little things?",
+        "label": 0
+    },
+    {
+        "text": "How can I keep stress under control?",
+        "label": 0
+    },
+    {
+        "text": "What is the role of breathing in relaxation?",
+        "label": 0
+    },
+    {
+        "text": "How to stay motivated while struggling?",
+        "label": 0
+    },
+    {
+        "text": "What are calming morning rituals?",
+        "label": 0
+    },
+    {
+        "text": "How to regain balance after stress?",
+        "label": 0
+    },
+    {
+        "text": "How can kindness reduce negativity?",
+        "label": 0
+    },
+    {
+        "text": "What strategies bring emotional peace?",
+        "label": 0
+    },
+    {
+        "text": "How do I calm down quickly in public?",
+        "label": 0
+    },
+    {
+        "text": "What are short practices for mental clarity?",
+        "label": 0
+    },
+    {
+        "text": "How to let go of unnecessary worries?",
+        "label": 0
+    },
+    {
+        "text": "How do I feel mentally lighter?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the benefit of positive affirmations?",
+        "label": 0
+    },
+    {
+        "text": "How can I handle stress without breaking down?",
+        "label": 0
+    },
+    {
+        "text": "What is the fastest way to relax?",
+        "label": 0
+    },
+    {
+        "text": "How to build optimism in daily life?",
+        "label": 0
+    },
+    {
+        "text": "How do I reduce mental clutter?",
+        "label": 0
+    },
+    {
+        "text": "How can I avoid stress eating?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the role of rest in mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How can I reset my brain for calmness?",
+        "label": 0
+    },
+    {
+        "text": "What role does nature play in happiness?",
+        "label": 0
+    },
+    {
+        "text": "How do I avoid negativity from social media?",
+        "label": 0
+    },
+    {
+        "text": "What is the best way to restore inner peace?",
+        "label": 0
+    },
+    {
+        "text": "How to reduce overthinking during exams?",
+        "label": 0
+    },
+    {
+        "text": "How can mindfulness improve happiness?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the role of humor in reducing stress?",
+        "label": 0
+    },
+    {
+        "text": "How to stay present and mindful?",
+        "label": 0
+    },
+    {
+        "text": "How do I calm myself during panic?",
+        "label": 0
+    },
+    {
+        "text": "What role does gratitude play in daily joy?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more hopeful?",
+        "label": 0
+    },
+    {
+        "text": "what are the best exercises for building muscle?",
+        "label": 1
+    },
+    {
+        "text": "How often should I do cardio to stay healthy?",
+        "label": 1
+    },
+    {
+        "text": "Tips for improving endurance during workouts?",
+        "label": 1
+    },
+    {
+        "text": "How can I prevent injuries while exercising?",
+        "label": 1
+    },
+    {
+        "text": "What is a good warm-up routine before lifting weights?",
+        "label": 1
+    },
+    {
+        "text": "How do I increase my flexibility?",
+        "label": 1
+    },
+    {
+        "text": "Best exercises for weight loss?",
+        "label": 1
+    },
+    {
+        "text": "How long should my workout sessions be?",
+        "label": 1
+    },
+    {
+        "text": "What are effective strength training methods?",
+        "label": 1
+    },
+    {
+        "text": "How to improve muscle recovery after exercise?",
+        "label": 1
+    },
+    {
+        "text": "What are the best foods for weight loss?",
+        "label": 2
+    },
+    {
+        "text": "How much protein do I need daily?",
+        "label": 2
+    },
+    {
+        "text": "What are healthy snack options?",
+        "label": 2
+    },
+    {
+        "text": "Can I gain muscle without supplements?",
+        "label": 2
+    },
+    {
+        "text": "How to read nutrition labels effectively?",
+        "label": 2
+    },
+    {
+        "text": "What vitamins are essential for overall health?",
+        "label": 2
+    },
+    {
+        "text": "How to balance carbs and fats in my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are signs of dehydration?",
+        "label": 2
+    },
+    {
+        "text": "How to plan meals for better nutrition?",
+        "label": 2
+    },
+    {
+        "text": "What are good sources of plant-based protein?",
+        "label": 2
+    },
+    {
+        "text": "How to stay motivated for regular workouts?",
+        "label": 1
+    },
+    {
+        "text": "What are low-impact exercises for beginners?",
+        "label": 1
+    },
+    {
+        "text": "How to improve cardiovascular health?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the best way to burn belly fat?",
+        "label": 1
+    },
+    {
+        "text": "How can I build leg strength effectively?",
+        "label": 1
+    },
+    {
+        "text": "What equipment do I need for home workouts?",
+        "label": 1
+    },
+    {
+        "text": "Can I gain muscle with bodyweight exercises?",
+        "label": 1
+    },
+    {
+        "text": "How do I do a proper push-up?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the difference between aerobic and anaerobic exercise?",
+        "label": 1
+    },
+    {
+        "text": "How much water should I drink during workouts?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the role of protein in muscle building?",
+        "label": 1
+    },
+    {
+        "text": "Is it better to work out in the morning or evening?",
+        "label": 1
+    },
+    {
+        "text": "How can I increase my stamina for running?",
+        "label": 1
+    },
+    {
+        "text": "What are circuit training workouts?",
+        "label": 1
+    },
+    {
+        "text": "How to reduce muscle soreness after exercise?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the best way to incorporate stretching?",
+        "label": 1
+    },
+    {
+        "text": "How do I improve balance through exercise?",
+        "label": 1
+    },
+    {
+        "text": "What is cross-training and why is it beneficial?",
+        "label": 1
+    },
+    {
+        "text": "How to track calories burned during exercise?",
+        "label": 1
+    },
+    {
+        "text": "Can exercise help with chronic pain?",
+        "label": 1
+    },
+    {
+        "text": "What are the best foods for weight loss?",
+        "label": 2
+    },
+    {
+        "text": "How much protein do I need daily?",
+        "label": 2
+    },
+    {
+        "text": "What are healthy snack options?",
+        "label": 2
+    },
+    {
+        "text": "Can I gain muscle without supplements?",
+        "label": 2
+    },
+    {
+        "text": "How to read nutrition labels effectively?",
+        "label": 2
+    },
+    {
+        "text": "What vitamins are essential for overall health?",
+        "label": 2
+    },
+    {
+        "text": "How to balance carbs and fats in my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are signs of dehydration?",
+        "label": 2
+    },
+    {
+        "text": "How to plan meals for better nutrition?",
+        "label": 2
+    },
+    {
+        "text": "What are good sources of plant-based protein?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce sugar intake?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of eating whole foods?",
+        "label": 2
+    },
+    {
+        "text": "How important is fiber in the diet?",
+        "label": 2
+    },
+    {
+        "text": "How do I know if I\u2019m allergic to certain foods?",
+        "label": 2
+    },
+    {
+        "text": "What is intermittent fasting and is it safe?",
+        "label": 2
+    },
+    {
+        "text": "How to increase my daily water intake?",
+        "label": 2
+    },
+    {
+        "text": "What supplements should I consider?",
+        "label": 2
+    },
+    {
+        "text": "How to avoid overeating?",
+        "label": 2
+    },
+    {
+        "text": "What are the effects of caffeine on health?",
+        "label": 2
+    },
+    {
+        "text": "Best foods for improving digestion?",
+        "label": 2
+    },
+    {
+        "text": "What exercises help tone the arms?",
+        "label": 1
+    },
+    {
+        "text": "How to start running as a beginner?",
+        "label": 1
+    },
+    {
+        "text": "What is HIIT and is it effective?",
+        "label": 1
+    },
+    {
+        "text": "How do I measure my fitness progress?",
+        "label": 1
+    },
+    {
+        "text": "Can I build muscle without weights?",
+        "label": 1
+    },
+    {
+        "text": "How to improve posture through exercise?",
+        "label": 1
+    },
+    {
+        "text": "What are the benefits of yoga for fitness?",
+        "label": 1
+    },
+    {
+        "text": "How to avoid plateauing in workouts?",
+        "label": 1
+    },
+    {
+        "text": "Best stretches before and after exercise?",
+        "label": 1
+    },
+    {
+        "text": "How many rest days do I need per week?",
+        "label": 1
+    },
+    {
+        "text": "How to stay motivated for regular workouts?",
+        "label": 1
+    },
+    {
+        "text": "What are low-impact exercises for beginners?",
+        "label": 1
+    },
+    {
+        "text": "How to improve cardiovascular health?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the best way to burn belly fat?",
+        "label": 1
+    },
+    {
+        "text": "How can I build leg strength effectively?",
+        "label": 1
+    },
+    {
+        "text": "What equipment do I need for home workouts?",
+        "label": 1
+    },
+    {
+        "text": "Can I gain muscle with bodyweight exercises?",
+        "label": 1
+    },
+    {
+        "text": "How do I do a proper push-up?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the difference between aerobic and anaerobic exercise?",
+        "label": 1
+    },
+    {
+        "text": "How much water should I drink during workouts?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the role of protein in muscle building?",
+        "label": 1
+    },
+    {
+        "text": "Is it better to work out in the morning or evening?",
+        "label": 1
+    },
+    {
+        "text": "How can I increase my stamina for running?",
+        "label": 1
+    },
+    {
+        "text": "What are circuit training workouts?",
+        "label": 1
+    },
+    {
+        "text": "How to reduce muscle soreness after exercise?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the best way to incorporate stretching?",
+        "label": 1
+    },
+    {
+        "text": "How do I improve balance through exercise?",
+        "label": 1
+    },
+    {
+        "text": "What is cross-training and why is it beneficial?",
+        "label": 1
+    },
+    {
+        "text": "How to track calories burned during exercise?",
+        "label": 1
+    },
+    {
+        "text": "Can exercise help with chronic pain?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s a good beginner workout plan?",
+        "label": 1
+    },
+    {
+        "text": "Should I work out every day?",
+        "label": 1
+    },
+    {
+        "text": "How to maintain fitness while traveling?",
+        "label": 1
+    },
+    {
+        "text": "Are fitness apps useful for tracking progress?",
+        "label": 1
+    },
+    {
+        "text": "How can I strengthen my core muscles?",
+        "label": 1
+    },
+    {
+        "text": "What home exercises can replace gym equipment?",
+        "label": 1
+    },
+    {
+        "text": "How do I set fitness goals I can achieve?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the impact of rest on muscle growth?",
+        "label": 1
+    },
+    {
+        "text": "Does walking daily improve cardiovascular health?",
+        "label": 1
+    },
+    {
+        "text": "How can I safely return to exercise after an injury?",
+        "label": 1
+    },
+    {
+        "text": "How to create a balanced vegetarian diet?",
+        "label": 2
+    },
+    {
+        "text": "What foods help improve brain function?",
+        "label": 2
+    },
+    {
+        "text": "How much fat should I eat daily?",
+        "label": 2
+    },
+    {
+        "text": "What foods can boost my immune system?",
+        "label": 2
+    },
+    {
+        "text": "Are carbs bad for weight loss?",
+        "label": 2
+    },
+    {
+        "text": "How can I reduce salt intake?",
+        "label": 2
+    },
+    {
+        "text": "What are probiotics and their benefits?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy on a budget?",
+        "label": 2
+    },
+    {
+        "text": "What is the role of antioxidants in health?",
+        "label": 2
+    },
+    {
+        "text": "How to manage sugar cravings?",
+        "label": 2
+    },
+    {
+        "text": "What is the glycemic index and why does it matter?",
+        "label": 2
+    },
+    {
+        "text": "How can I increase my intake of vitamins naturally?",
+        "label": 2
+    },
+    {
+        "text": "What foods should I avoid for better skin?",
+        "label": 2
+    },
+    {
+        "text": "Why is meal prepping important?",
+        "label": 2
+    },
+    {
+        "text": "How do I balance nutrition and exercise?",
+        "label": 2
+    },
+    {
+        "text": "Can I eat carbs at night?",
+        "label": 2
+    },
+    {
+        "text": "How does hydration affect metabolism?",
+        "label": 2
+    },
+    {
+        "text": "What are good sources of omega-3 fatty acids?",
+        "label": 2
+    },
+    {
+        "text": "How to understand food portion sizes?",
+        "label": 2
+    },
+    {
+        "text": "Are supplements necessary for athletes?",
+        "label": 2
+    },
+    {
+        "text": "How do processed foods affect my health?",
+        "label": 2
+    },
+    {
+        "text": "Are smoothies a healthy breakfast option?",
+        "label": 2
+    },
+    {
+        "text": "What does 'clean eating' mean?",
+        "label": 2
+    },
+    {
+        "text": "How can I spot hidden sugars in foods?",
+        "label": 2
+    },
+    {
+        "text": "What is the best way to get enough calcium?",
+        "label": 2
+    },
+    {
+        "text": "What are superfoods and do they work?",
+        "label": 2
+    },
+    {
+        "text": "How to safely lose weight through diet?",
+        "label": 2
+    },
+    {
+        "text": "What foods should I eat for healthy hair?",
+        "label": 2
+    },
+    {
+        "text": "Are energy drinks safe?",
+        "label": 2
+    },
+    {
+        "text": "How can I keep my cholesterol in check?",
+        "label": 2
+    },
+    {
+        "text": "What drinks help with hydration besides water?",
+        "label": 2
+    },
+    {
+        "text": "Do I need vitamin D supplements?",
+        "label": 2
+    },
+    {
+        "text": "How can I make healthy choices when dining out?",
+        "label": 2
+    },
+    {
+        "text": "Are low-fat foods always healthier?",
+        "label": 2
+    },
+    {
+        "text": "What is mindful eating and its benefits?",
+        "label": 2
+    },
+    {
+        "text": "How do food allergies differ from intolerances?",
+        "label": 2
+    },
+    {
+        "text": "How to avoid nutrient deficiencies on a vegan diet?",
+        "label": 2
+    },
+    {
+        "text": "What are signs of food intolerance?",
+        "label": 2
+    },
+    {
+        "text": "How to get more iron from food?",
+        "label": 2
+    },
+    {
+        "text": "Are natural sweeteners better than sugar?",
+        "label": 2
+    },
+    {
+        "text": "How to choose healthy options in the grocery store?",
+        "label": 2
+    },
+    {
+        "text": "Can multivitamins replace a balanced diet?",
+        "label": 2
+    },
+    {
+        "text": "What impact does skipping meals have?",
+        "label": 2
+    },
+    {
+        "text": "Do I need protein shakes if I work out?",
+        "label": 2
+    },
+    {
+        "text": "How can I cut down on processed snacks?",
+        "label": 2
+    },
+    {
+        "text": "What does organic food mean?",
+        "label": 2
+    },
+    {
+        "text": "Are low-carb diets safe?",
+        "label": 2
+    },
+    {
+        "text": "What\u2019s the healthiest way to cook vegetables?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of eating locally grown food?",
+        "label": 2
+    },
+    {
+        "text": "Should I avoid gluten if I\u2019m not allergic?",
+        "label": 2
+    },
+    {
+        "text": "How does alcohol affect nutrition?",
+        "label": 2
+    },
+    {
+        "text": "Can I trust diet trends on social media?",
+        "label": 2
+    },
+    {
+        "text": "How do legumes fit in a healthy diet?",
+        "label": 2
+    },
+    {
+        "text": "How often should I eat seafood?",
+        "label": 2
+    },
+    {
+        "text": "Can lack of sleep affect nutrition?",
+        "label": 2
+    },
+    {
+        "text": "What are the dangers of fad diets?",
+        "label": 2
+    },
+    {
+        "text": "How to make healthier desserts?",
+        "label": 2
+    },
+    {
+        "text": "Is fruit juice as healthy as whole fruit?",
+        "label": 2
+    },
+    {
+        "text": "How can I meal prep for a busy week?",
+        "label": 2
+    },
+    {
+        "text": "Does vitamin C prevent colds?",
+        "label": 2
+    },
+    {
+        "text": "How can stretching improve mobility?",
+        "label": 1
+    },
+    {
+        "text": "What is functional training?",
+        "label": 1
+    },
+    {
+        "text": "Are resistance bands effective for strength?",
+        "label": 1
+    },
+    {
+        "text": "What are bodyweight exercises for beginners?",
+        "label": 1
+    },
+    {
+        "text": "How to stay active at a desk job?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the best warm up before running?",
+        "label": 1
+    },
+    {
+        "text": "How does regular exercise affect sleep?",
+        "label": 1
+    },
+    {
+        "text": "What is a healthy heart rate during exercise?",
+        "label": 1
+    },
+    {
+        "text": "Can exercise help manage chronic conditions?",
+        "label": 1
+    },
+    {
+        "text": "How do I measure my flexibility progress?",
+        "label": 1
+    },
+    {
+        "text": "What is the difference between Pilates and yoga?",
+        "label": 1
+    },
+    {
+        "text": "How can I make morning workouts a habit?",
+        "label": 1
+    },
+    {
+        "text": "What is circuit training for fat loss?",
+        "label": 1
+    },
+    {
+        "text": "How long should rest intervals be in lifting?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s the safest way to increase running distance?",
+        "label": 1
+    },
+    {
+        "text": "Can kids do strength training safely?",
+        "label": 1
+    },
+    {
+        "text": "How to stick to a workout routine long-term?",
+        "label": 1
+    },
+    {
+        "text": "What exercise helps with lower back pain?",
+        "label": 1
+    },
+    {
+        "text": "How to avoid shin splints when running?",
+        "label": 1
+    },
+    {
+        "text": "Should I exercise if I feel tired?",
+        "label": 1
+    },
+    {
+        "text": "What should I do on rest days?",
+        "label": 1
+    },
+    {
+        "text": "How to make exercise more enjoyable?",
+        "label": 1
+    },
+    {
+        "text": "What are good exercises for seniors?",
+        "label": 1
+    },
+    {
+        "text": "What music helps motivate during workouts?",
+        "label": 1
+    },
+    {
+        "text": "How to maintain good form during deadlifts?",
+        "label": 1
+    },
+    {
+        "text": "Can group fitness classes boost motivation?",
+        "label": 1
+    },
+    {
+        "text": "What are proper breathing techniques for running?",
+        "label": 1
+    },
+    {
+        "text": "How to make time for fitness with a busy schedule?",
+        "label": 1
+    },
+    {
+        "text": "How do plyometric exercises improve power?",
+        "label": 1
+    },
+    {
+        "text": "Is fitness tracking technology accurate?",
+        "label": 1
+    },
+    {
+        "text": "What\u2019s a good cool-down after intense workouts?",
+        "label": 1
+    },
+    {
+        "text": "How to vary workouts to avoid boredom?",
+        "label": 1
+    },
+    {
+        "text": "What is the best way to train for a marathon?",
+        "label": 1
+    },
+    {
+        "text": "How can exercise help with stress relief?",
+        "label": 1
+    },
+    {
+        "text": "Can gardening count as physical activity?",
+        "label": 1
+    },
+    {
+        "text": "What are signs of overtraining?",
+        "label": 1
+    },
+    {
+        "text": "How to safely lift heavy weights?",
+        "label": 1
+    },
+    {
+        "text": "How can dance workouts benefit health?",
+        "label": 1
+    },
+    {
+        "text": "Is swimming good for overall fitness?",
+        "label": 1
+    },
+    {
+        "text": "What are active recovery exercises?",
+        "label": 1
+    },
+    {
+        "text": "What are the best foods for weight loss?",
+        "label": 2
+    },
+    {
+        "text": "How much protein do I need daily?",
+        "label": 2
+    },
+    {
+        "text": "What are healthy snack options?",
+        "label": 2
+    },
+    {
+        "text": "Can I gain muscle without supplements?",
+        "label": 2
+    },
+    {
+        "text": "How to read nutrition labels effectively?",
+        "label": 2
+    },
+    {
+        "text": "What's a balanced diet for a vegetarian?",
+        "label": 2
+    },
+    {
+        "text": "Tips for meal prepping for the week?",
+        "label": 2
+    },
+    {
+        "text": "How to curb sugar cravings?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of drinking more water?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthier on a budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some high-fiber foods?",
+        "label": 2
+    },
+    {
+        "text": "How to make a healthy breakfast in a hurry?",
+        "label": 2
+    },
+    {
+        "text": "What foods help with bloating?",
+        "label": 2
+    },
+    {
+        "text": "How to create a meal plan for weight gain?",
+        "label": 2
+    },
+    {
+        "text": "What is the difference between good and bad fats?",
+        "label": 2
+    },
+    {
+        "text": "How to eat more vegetables without noticing?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to junk food?",
+        "label": 2
+    },
+    {
+        "text": "How much water should I drink per day?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that boost metabolism?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy while traveling?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of a plant-based diet?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce my calorie intake?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy dessert ideas?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough iron as a vegan?",
+        "label": 2
+    },
+    {
+        "text": "What are the best foods to eat before a workout?",
+        "label": 2
+    },
+    {
+        "text": "How to make a quick and healthy dinner?",
+        "label": 2
+    },
+    {
+        "text": "What's a good low-carb meal plan?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy at a fast-food restaurant?",
+        "label": 2
+    },
+    {
+        "text": "What are some protein sources for non-meat eaters?",
+        "label": 2
+    },
+    {
+        "text": "How to calculate my daily calorie needs?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy smoothie recipes?",
+        "label": 2
+    },
+    {
+        "text": "How to increase my fruit and vegetable intake?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve skin health?",
+        "label": 2
+    },
+    {
+        "text": "How to stop emotional eating?",
+        "label": 2
+    },
+    {
+        "text": "What's the best way to get enough vitamins?",
+        "label": 2
+    },
+    {
+        "text": "How to choose healthy cooking oils?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to soda?",
+        "label": 2
+    },
+    {
+        "text": "How can I reduce my sugar intake?",
+        "label": 2
+    },
+    {
+        "text": "What foods help me stay full longer?",
+        "label": 2
+    },
+    {
+        "text": "How to meal prep for a whole family?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy lunch ideas for work?",
+        "label": 2
+    },
+    {
+        "text": "How to get more protein from plants?",
+        "label": 2
+    },
+    {
+        "text": "What are some easy, healthy dinner recipes?",
+        "label": 2
+    },
+    {
+        "text": "How to stay on track with my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are the best foods for post-workout recovery?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough calcium without dairy?",
+        "label": 2
+    },
+    {
+        "text": "What are some gluten-free meal ideas?",
+        "label": 2
+    },
+    {
+        "text": "How can I improve my gut health with food?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of healthy fats?",
+        "label": 2
+    },
+    {
+        "text": "How to make a healthy weeknight dinner?",
+        "label": 2
+    },
+    {
+        "text": "What are some high-protein breakfast ideas?",
+        "label": 2
+    },
+    {
+        "text": "How to eat more mindfully?",
+        "label": 2
+    },
+    {
+        "text": "What's a good diet for muscle building?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce my sodium intake?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that boost my energy?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy at a restaurant?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of probiotics?",
+        "label": 2
+    },
+    {
+        "text": "How to plan a healthy shopping list?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy freezer meals?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy on the go?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve focus and memory?",
+        "label": 2
+    },
+    {
+        "text": "How to meal prep for a single person?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to rice?",
+        "label": 2
+    },
+    {
+        "text": "How to eat less meat?",
+        "label": 2
+    },
+    {
+        "text": "What's the best way to get enough protein for workouts?",
+        "label": 2
+    },
+    {
+        "text": "How can I increase my fiber intake?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for snacking?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy without cooking every night?",
+        "label": 2
+    },
+    {
+        "text": "What are some ways to make vegetables taste better?",
+        "label": 2
+    },
+    {
+        "text": "How to find a healthy balance in my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some low-calorie snack ideas?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you're busy?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy tips for a sweet tooth?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce cravings for unhealthy foods?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy breakfast ideas?",
+        "label": 2
+    },
+    {
+        "text": "How to build a healthy relationship with food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy comfort foods?",
+        "label": 2
+    },
+    {
+        "text": "How to get more protein into a vegetarian diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to bread?",
+        "label": 2
+    },
+    {
+        "text": "How can I improve my diet for better sleep?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods to eat at night?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a college student budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy lunch ideas?",
+        "label": 2
+    },
+    {
+        "text": "How to stay full throughout the day?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy substitutions for baking?",
+        "label": 2
+    },
+    {
+        "text": "How can I get more nutrients from my meals?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help reduce inflammation?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy with a busy work schedule?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy meal ideas for picky eaters?",
+        "label": 2
+    },
+    {
+        "text": "How to track my macros correctly?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy ways to gain weight?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my own healthy snacks?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of a low-sugar diet?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you don't like cooking?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to pasta?",
+        "label": 2
+    },
+    {
+        "text": "How to find motivation to eat healthy?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for glowing skin?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my food healthier without sacrificing taste?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve brain health?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy and stay on a budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy breakfast options for kids?",
+        "label": 2
+    },
+    {
+        "text": "How can I stop binge eating?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with anxiety?",
+        "label": 2
+    },
+    {
+        "text": "How to increase my protein intake for muscle growth?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to junk food?",
+        "label": 2
+    },
+    {
+        "text": "How to read food labels for sugar content?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy snacks for a road trip?",
+        "label": 2
+    },
+    {
+        "text": "How to make a quick and healthy smoothie?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that boost the immune system?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy and still enjoy food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy dinner ideas for families?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce bloating with diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods for a healthy gut?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy while dining out?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to chips?",
+        "label": 2
+    },
+    {
+        "text": "How to build a healthy meal plan for a week?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for weight management?",
+        "label": 2
+    },
+    {
+        "text": "How to get more protein into my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with a cold?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a tight schedule?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy snacks?",
+        "label": 2
+    },
+    {
+        "text": "How to make healthy desserts at home?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve heart health?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce my intake of processed foods?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for fast food?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my meals more nutrient-dense?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with energy levels?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you're not a good cook?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to sugary drinks?",
+        "label": 2
+    },
+    {
+        "text": "How to build a meal plan for a week?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods to eat for a flat stomach?",
+        "label": 2
+    },
+    {
+        "text": "How to get more fiber in my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy snack ideas for late at night?",
+        "label": 2
+    },
+    {
+        "text": "How to manage a healthy diet for a family?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with inflammation?",
+        "label": 2
+    },
+    {
+        "text": "How to choose healthy food options at the grocery store?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy lunch ideas to pack?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough protein without meat?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy breakfast ideas for weight loss?",
+        "label": 2
+    },
+    {
+        "text": "How to make healthy meals from scratch?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve mood?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a student budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy dessert ideas that aren't too sweet?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy and save money?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods to avoid for a healthy diet?",
+        "label": 2
+    },
+    {
+        "text": "How to meal prep for a week of healthy eating?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for dinner?",
+        "label": 2
+    },
+    {
+        "text": "How to get more vitamins from my food?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy dinner recipes?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy during the holidays?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to coffee?",
+        "label": 2
+    },
+    {
+        "text": "How to make a healthy salad dressing?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with brain fog?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you're a vegetarian?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for snacks on the go?",
+        "label": 2
+    },
+    {
+        "text": "How to build a balanced diet for a healthy lifestyle?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for a healthy heart?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough protein for workouts?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to sugar?",
+        "label": 2
+    },
+    {
+        "text": "How to make a healthy breakfast smoothie?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with muscle soreness?",
+        "label": 2
+    },
+    {
+        "text": "How to make a meal plan that works for me?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to white bread?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough energy from my food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for strong bones?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a budget and stay on track?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for a quick dinner?",
+        "label": 2
+    },
+    {
+        "text": "How to build a healthy relationship with food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy comfort foods?",
+        "label": 2
+    },
+    {
+        "text": "How to get more protein into a vegetarian diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to bread?",
+        "label": 2
+    },
+    {
+        "text": "How can I improve my diet for better sleep?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods to eat at night?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a college student budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy lunch ideas?",
+        "label": 2
+    },
+    {
+        "text": "How to stay full throughout the day?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy substitutions for baking?",
+        "label": 2
+    },
+    {
+        "text": "How can I get more nutrients from my meals?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help reduce inflammation?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy with a busy work schedule?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy meal ideas for picky eaters?",
+        "label": 2
+    },
+    {
+        "text": "How to track my macros correctly?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy ways to gain weight?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my own healthy snacks?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of a low-sugar diet?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you don't like cooking?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to pasta?",
+        "label": 2
+    },
+    {
+        "text": "How to find motivation to eat healthy?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for glowing skin?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my food healthier without sacrificing taste?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve brain health?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy and stay on a budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy breakfast options for kids?",
+        "label": 2
+    },
+    {
+        "text": "How can I stop binge eating?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with anxiety?",
+        "label": 2
+    },
+    {
+        "text": "How to increase my protein intake for muscle growth?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to junk food?",
+        "label": 2
+    },
+    {
+        "text": "How to read food labels for sugar content?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy snacks for a road trip?",
+        "label": 2
+    },
+    {
+        "text": "How to make a quick and healthy smoothie?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that boost the immune system?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy and still enjoy food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy dinner ideas for families?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce bloating with diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods for a healthy gut?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy while dining out?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to chips?",
+        "label": 2
+    },
+    {
+        "text": "How to build a healthy meal plan for a week?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for weight management?",
+        "label": 2
+    },
+    {
+        "text": "How to get more protein into my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with a cold?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a tight schedule?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy snacks?",
+        "label": 2
+    },
+    {
+        "text": "How to make healthy desserts at home?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve heart health?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce my intake of processed foods?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for fast food?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my meals more nutrient-dense?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with energy levels?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you're not a good cook?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to sugary drinks?",
+        "label": 2
+    },
+    {
+        "text": "How to build a meal plan for a week?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods to eat for a flat stomach?",
+        "label": 2
+    },
+    {
+        "text": "How to get more fiber in my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy snack ideas for late at night?",
+        "label": 2
+    },
+    {
+        "text": "How to manage a healthy diet for a family?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with inflammation?",
+        "label": 2
+    },
+    {
+        "text": "How to choose healthy food options at the grocery store?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy lunch ideas to pack?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough protein without meat?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy breakfast ideas for weight loss?",
+        "label": 2
+    },
+    {
+        "text": "How to make healthy meals from scratch?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve mood?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a student budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy dessert ideas that aren't too sweet?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy and save money?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods to avoid for a healthy diet?",
+        "label": 2
+    },
+    {
+        "text": "How to meal prep for a week of healthy eating?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for dinner?",
+        "label": 2
+    },
+    {
+        "text": "How to get more vitamins from my food?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy dinner recipes?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy during the holidays?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to coffee?",
+        "label": 2
+    },
+    {
+        "text": "How to make a healthy salad dressing?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with brain fog?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you're a vegetarian?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for snacks on the go?",
+        "label": 2
+    },
+    {
+        "text": "How to build a balanced diet for a healthy lifestyle?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for a healthy heart?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough protein for workouts?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to sugar?",
+        "label": 2
+    },
+    {
+        "text": "How to make a healthy breakfast smoothie?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with muscle soreness?",
+        "label": 2
+    },
+    {
+        "text": "How to make a meal plan that works for me?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to white bread?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough energy from my food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for strong bones?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a budget and stay on track?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for a quick dinner?",
+        "label": 2
+    },
+    {
+        "text": "How to build a healthy relationship with food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy comfort foods?",
+        "label": 2
+    },
+    {
+        "text": "How to get more protein into a vegetarian diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to bread?",
+        "label": 2
+    },
+    {
+        "text": "How can I improve my diet for better sleep?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods to eat at night?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a college student budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy lunch ideas?",
+        "label": 2
+    },
+    {
+        "text": "How to stay full throughout the day?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy substitutions for baking?",
+        "label": 2
+    },
+    {
+        "text": "How can I get more nutrients from my meals?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help reduce inflammation?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy with a busy work schedule?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy meal ideas for picky eaters?",
+        "label": 2
+    },
+    {
+        "text": "How to track my macros correctly?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy ways to gain weight?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my own healthy snacks?",
+        "label": 2
+    },
+    {
+        "text": "What are the benefits of a low-sugar diet?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you don't like cooking?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to pasta?",
+        "label": 2
+    },
+    {
+        "text": "How to find motivation to eat healthy?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for glowing skin?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my food healthier without sacrificing taste?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve brain health?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy and stay on a budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy breakfast options for kids?",
+        "label": 2
+    },
+    {
+        "text": "How can I stop binge eating?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with anxiety?",
+        "label": 2
+    },
+    {
+        "text": "How to increase my protein intake for muscle growth?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to junk food?",
+        "label": 2
+    },
+    {
+        "text": "How to read food labels for sugar content?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy snacks for a road trip?",
+        "label": 2
+    },
+    {
+        "text": "How to make a quick and healthy smoothie?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that boost the immune system?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy and still enjoy food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy dinner ideas for families?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce bloating with diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods for a healthy gut?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy while dining out?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to chips?",
+        "label": 2
+    },
+    {
+        "text": "How to build a healthy meal plan for a week?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for weight management?",
+        "label": 2
+    },
+    {
+        "text": "How to get more protein into my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with a cold?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a tight schedule?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy snacks?",
+        "label": 2
+    },
+    {
+        "text": "How to make healthy desserts at home?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve heart health?",
+        "label": 2
+    },
+    {
+        "text": "How to reduce my intake of processed foods?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for fast food?",
+        "label": 2
+    },
+    {
+        "text": "How can I make my meals more nutrient-dense?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with energy levels?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you're not a good cook?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to sugary drinks?",
+        "label": 2
+    },
+    {
+        "text": "How to build a meal plan for a week?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods to eat for a flat stomach?",
+        "label": 2
+    },
+    {
+        "text": "How to get more fiber in my diet?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy snack ideas for late at night?",
+        "label": 2
+    },
+    {
+        "text": "How to manage a healthy diet for a family?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with inflammation?",
+        "label": 2
+    },
+    {
+        "text": "How to choose healthy food options at the grocery store?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy lunch ideas to pack?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough protein without meat?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy breakfast ideas for weight loss?",
+        "label": 2
+    },
+    {
+        "text": "How to make healthy meals from scratch?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that improve mood?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a student budget?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy dessert ideas that aren't too sweet?",
+        "label": 2
+    },
+    {
+        "text": "How can I eat healthy and save money?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods to avoid for a healthy diet?",
+        "label": 2
+    },
+    {
+        "text": "How to meal prep for a week of healthy eating?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for dinner?",
+        "label": 2
+    },
+    {
+        "text": "How to get more vitamins from my food?",
+        "label": 2
+    },
+    {
+        "text": "What are some quick and healthy dinner recipes?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy during the holidays?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to coffee?",
+        "label": 2
+    },
+    {
+        "text": "How to make a healthy salad dressing?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with brain fog?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy when you're a vegetarian?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for snacks on the go?",
+        "label": 2
+    },
+    {
+        "text": "How to build a balanced diet for a healthy lifestyle?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for a healthy heart?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough protein for workouts?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to sugar?",
+        "label": 2
+    },
+    {
+        "text": "How to make a healthy breakfast smoothie?",
+        "label": 2
+    },
+    {
+        "text": "What are some foods that help with muscle soreness?",
+        "label": 2
+    },
+    {
+        "text": "How to make a meal plan that works for me?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy alternatives to white bread?",
+        "label": 2
+    },
+    {
+        "text": "How to get enough energy from my food?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy foods for strong bones?",
+        "label": 2
+    },
+    {
+        "text": "How to eat healthy on a budget and stay on track?",
+        "label": 2
+    },
+    {
+        "text": "What are some healthy options for a quick dinner?",
+        "label": 2
+    },
+    {
+        "text": "How can I stop overthinking every night?",
+        "label": 0
+    },
+    {
+        "text": "Ways to relax before going to sleep?",
+        "label": 0
+    },
+    {
+        "text": "How do I stay positive when everything feels hard?",
+        "label": 0
+    },
+    {
+        "text": "What are some simple habits to boost my mood?",
+        "label": 0
+    },
+    {
+        "text": "Can meditation help me manage stress at work?",
+        "label": 0
+    },
+    {
+        "text": "How to cope with loneliness when living alone?",
+        "label": 0
+    },
+    {
+        "text": "Best daily routines for better mental health?",
+        "label": 0
+    },
+    {
+        "text": "How do I handle panic attacks naturally?",
+        "label": 0
+    },
+    {
+        "text": "Tips for building confidence and self-esteem?",
+        "label": 0
+    },
+    {
+        "text": "What can I do to prevent burnout at work?",
+        "label": 0
+    },
+    {
+        "text": "How to stay calm before an important presentation?",
+        "label": 0
+    },
+    {
+        "text": "What hobbies are good for reducing anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How do I improve focus when my mind feels cloudy?",
+        "label": 0
+    },
+    {
+        "text": "What are grounding techniques for stress relief?",
+        "label": 0
+    },
+    {
+        "text": "How can I deal with constant worrying?",
+        "label": 0
+    },
+    {
+        "text": "Best way to start journaling for mental health?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop comparing myself to others?",
+        "label": 0
+    },
+    {
+        "text": "What affirmations actually work for happiness?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more motivated every morning?",
+        "label": 0
+    },
+    {
+        "text": "Ways to cope with grief after losing someone?",
+        "label": 0
+    },
+    {
+        "text": "How do I practice mindfulness daily?",
+        "label": 0
+    },
+    {
+        "text": "What are some breathing exercises for relaxation?",
+        "label": 0
+    },
+    {
+        "text": "How do I become more emotionally resilient?",
+        "label": 0
+    },
+    {
+        "text": "What strategies help reduce social anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel happier with small daily habits?",
+        "label": 0
+    },
+    {
+        "text": "Best podcasts for improving mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How do I detach from negative thoughts?",
+        "label": 0
+    },
+    {
+        "text": "What are tips for staying hopeful during tough times?",
+        "label": 0
+    },
+    {
+        "text": "How to avoid feeling overwhelmed by small tasks?",
+        "label": 0
+    },
+    {
+        "text": "How can gratitude journals make me happier?",
+        "label": 0
+    },
+    {
+        "text": "Best self-care practices for weekends?",
+        "label": 0
+    },
+    {
+        "text": "How to stop procrastinating when anxious?",
+        "label": 0
+    },
+    {
+        "text": "Can yoga help improve my mood?",
+        "label": 0
+    },
+    {
+        "text": "How to create a calming bedtime routine?",
+        "label": 0
+    },
+    {
+        "text": "What music is best for relaxation?",
+        "label": 0
+    },
+    {
+        "text": "How to avoid emotional exhaustion?",
+        "label": 0
+    },
+    {
+        "text": "What are quick stress relief methods at work?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more connected with others?",
+        "label": 0
+    },
+    {
+        "text": "How do I balance my emotions better?",
+        "label": 0
+    },
+    {
+        "text": "How can I stop feeling so restless?",
+        "label": 0
+    },
+    {
+        "text": "What daily practices help reduce anxiety long term?",
+        "label": 0
+    },
+    {
+        "text": "How do I overcome fear of failure?",
+        "label": 0
+    },
+    {
+        "text": "How can I increase patience in daily life?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more peaceful in the mornings?",
+        "label": 0
+    },
+    {
+        "text": "What small steps help me avoid negativity?",
+        "label": 0
+    },
+    {
+        "text": "How do I boost my self-worth naturally?",
+        "label": 0
+    },
+    {
+        "text": "What is the best way to let go of past mistakes?",
+        "label": 0
+    },
+    {
+        "text": "How to develop more compassion for myself?",
+        "label": 0
+    },
+    {
+        "text": "How to regain motivation after feeling down?",
+        "label": 0
+    },
+    {
+        "text": "What are calming bedtime rituals for better sleep?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop being so hard on myself?",
+        "label": 0
+    },
+    {
+        "text": "What small acts of kindness can I do daily?",
+        "label": 0
+    },
+    {
+        "text": "How do I reduce racing thoughts at night?",
+        "label": 0
+    },
+    {
+        "text": "Best morning habits to set a positive tone?",
+        "label": 0
+    },
+    {
+        "text": "How do I become more grateful?",
+        "label": 0
+    },
+    {
+        "text": "Can spending time in nature improve mood?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop dwelling on the past?",
+        "label": 0
+    },
+    {
+        "text": "Best way to reset after a stressful week?",
+        "label": 0
+    },
+    {
+        "text": "How do I stay emotionally stable during conflicts?",
+        "label": 0
+    },
+    {
+        "text": "How can I forgive myself for mistakes?",
+        "label": 0
+    },
+    {
+        "text": "What rituals help reduce anxiety in the morning?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop taking things personally?",
+        "label": 0
+    },
+    {
+        "text": "How can laughter improve mental health?",
+        "label": 0
+    },
+    {
+        "text": "What role does gratitude play in happiness?",
+        "label": 0
+    },
+    {
+        "text": "How do I set healthier boundaries with people?",
+        "label": 0
+    },
+    {
+        "text": "What are quick relaxation techniques?",
+        "label": 0
+    },
+    {
+        "text": "How can deep breathing calm my mind?",
+        "label": 0
+    },
+    {
+        "text": "How do I control anger more effectively?",
+        "label": 0
+    },
+    {
+        "text": "How can volunteering boost mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "What is the role of kindness in happiness?",
+        "label": 0
+    },
+    {
+        "text": "How can I live more mindfully?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop worrying about the future?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the best way to create a gratitude habit?",
+        "label": 0
+    },
+    {
+        "text": "How can I reduce stress during exams?",
+        "label": 0
+    },
+    {
+        "text": "How do I feel more hopeful when life is tough?",
+        "label": 0
+    },
+    {
+        "text": "What techniques help with emotional regulation?",
+        "label": 0
+    },
+    {
+        "text": "How to stop self-doubt from controlling me?",
+        "label": 0
+    },
+    {
+        "text": "How can I recharge after social events?",
+        "label": 0
+    },
+    {
+        "text": "How to build resilience in stressful jobs?",
+        "label": 0
+    },
+    {
+        "text": "What role does journaling play in healing?",
+        "label": 0
+    },
+    {
+        "text": "How to manage emotions during arguments?",
+        "label": 0
+    },
+    {
+        "text": "How can I stop replaying conversations in my head?",
+        "label": 0
+    },
+    {
+        "text": "What are best books for improving positivity?",
+        "label": 0
+    },
+    {
+        "text": "How can I train my brain to think positively?",
+        "label": 0
+    },
+    {
+        "text": "How do I deal with constant mental fatigue?",
+        "label": 0
+    },
+    {
+        "text": "What are good relaxation practices for evenings?",
+        "label": 0
+    },
+    {
+        "text": "How can I build a consistent meditation habit?",
+        "label": 0
+    },
+    {
+        "text": "What role does gratitude play in healing?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop perfectionism from stressing me?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the link between optimism and health?",
+        "label": 0
+    },
+    {
+        "text": "How can I improve my emotional awareness?",
+        "label": 0
+    },
+    {
+        "text": "How do I stay calm in unpredictable situations?",
+        "label": 0
+    },
+    {
+        "text": "How to reset my mood when I feel low?",
+        "label": 0
+    },
+    {
+        "text": "What apps are good for mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How to create a stress-free morning routine?",
+        "label": 0
+    },
+    {
+        "text": "What practices help with self-acceptance?",
+        "label": 0
+    },
+    {
+        "text": "How can I avoid negative influences?",
+        "label": 0
+    },
+    {
+        "text": "How to stay mentally strong under pressure?",
+        "label": 0
+    },
+    {
+        "text": "What are the benefits of gratitude journals?",
+        "label": 0
+    },
+    {
+        "text": "How can I improve self-compassion daily?",
+        "label": 0
+    },
+    {
+        "text": "How do I overcome feelings of worthlessness?",
+        "label": 0
+    },
+    {
+        "text": "How can I detach from toxic people?",
+        "label": 0
+    },
+    {
+        "text": "What is the best way to quiet a busy mind?",
+        "label": 0
+    },
+    {
+        "text": "How to stay hopeful during recovery?",
+        "label": 0
+    },
+    {
+        "text": "How do I build optimism step by step?",
+        "label": 0
+    },
+    {
+        "text": "What are calming hobbies for anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How do I shift my focus away from stress?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the role of nature in reducing stress?",
+        "label": 0
+    },
+    {
+        "text": "How do I manage fear during uncertainty?",
+        "label": 0
+    },
+    {
+        "text": "How can gratitude meditation improve happiness?",
+        "label": 0
+    },
+    {
+        "text": "What are some fun activities that reduce stress?",
+        "label": 0
+    },
+    {
+        "text": "How can I reframe negative experiences?",
+        "label": 0
+    },
+    {
+        "text": "How do I accept things I cannot control?",
+        "label": 0
+    },
+    {
+        "text": "What are effective strategies to stop worrying?",
+        "label": 0
+    },
+    {
+        "text": "How to bring more joy into my day?",
+        "label": 0
+    },
+    {
+        "text": "How can gratitude transform my mindset?",
+        "label": 0
+    },
+    {
+        "text": "How do I stay calm when plans change?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the impact of smiling on wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How can I simplify my life to reduce stress?",
+        "label": 0
+    },
+    {
+        "text": "How to regain positivity after setbacks?",
+        "label": 0
+    },
+    {
+        "text": "What role does creativity play in healing?",
+        "label": 0
+    },
+    {
+        "text": "How can I stop guilt from overwhelming me?",
+        "label": 0
+    },
+    {
+        "text": "How do I calm myself before bed?",
+        "label": 0
+    },
+    {
+        "text": "How to prevent emotional burnout?",
+        "label": 0
+    },
+    {
+        "text": "What are habits of mentally strong people?",
+        "label": 0
+    },
+    {
+        "text": "How can kindness improve mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "What strategies help with mental clarity?",
+        "label": 0
+    },
+    {
+        "text": "How to create a relaxing space at home?",
+        "label": 0
+    },
+    {
+        "text": "How can I deal with rejection better?",
+        "label": 0
+    },
+    {
+        "text": "What are small wins to celebrate daily?",
+        "label": 0
+    },
+    {
+        "text": "How to find calm during uncertainty?",
+        "label": 0
+    },
+    {
+        "text": "How do I feel lighter emotionally?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the best way to manage daily stress?",
+        "label": 0
+    },
+    {
+        "text": "How to stop worrying about things I can\u2019t change?",
+        "label": 0
+    },
+    {
+        "text": "How can I enjoy the present more?",
+        "label": 0
+    },
+    {
+        "text": "What are positive rituals for mornings?",
+        "label": 0
+    },
+    {
+        "text": "How to avoid burnout while studying?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the link between kindness and joy?",
+        "label": 0
+    },
+    {
+        "text": "How do I relax my mind quickly?",
+        "label": 0
+    },
+    {
+        "text": "How can I reduce exam stress naturally?",
+        "label": 0
+    },
+    {
+        "text": "What are mindful eating habits?",
+        "label": 0
+    },
+    {
+        "text": "How to boost positivity through gratitude?",
+        "label": 0
+    },
+    {
+        "text": "What role do friends play in wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more balanced emotionally?",
+        "label": 0
+    },
+    {
+        "text": "How to manage overthinking at work?",
+        "label": 0
+    },
+    {
+        "text": "What practices help reduce daily worries?",
+        "label": 0
+    },
+    {
+        "text": "How can I train my brain to relax?",
+        "label": 0
+    },
+    {
+        "text": "How do I make time for self-care?",
+        "label": 0
+    },
+    {
+        "text": "What is the power of smiling daily?",
+        "label": 0
+    },
+    {
+        "text": "How can I be kinder to myself?",
+        "label": 0
+    },
+    {
+        "text": "How do I stop worrying at bedtime?",
+        "label": 0
+    },
+    {
+        "text": "What daily gratitude rituals work best?",
+        "label": 0
+    },
+    {
+        "text": "How to overcome constant stress?",
+        "label": 0
+    },
+    {
+        "text": "What hobbies bring joy and peace?",
+        "label": 0
+    },
+    {
+        "text": "How to reset my emotions after stress?",
+        "label": 0
+    },
+    {
+        "text": "What are practical steps for calmness?",
+        "label": 0
+    },
+    {
+        "text": "How can I manage emotions better?",
+        "label": 0
+    },
+    {
+        "text": "How do I avoid spiraling thoughts?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the best way to cultivate gratitude?",
+        "label": 0
+    },
+    {
+        "text": "How to find joy in little things?",
+        "label": 0
+    },
+    {
+        "text": "How can I keep stress under control?",
+        "label": 0
+    },
+    {
+        "text": "What is the role of breathing in relaxation?",
+        "label": 0
+    },
+    {
+        "text": "How to stay motivated while struggling?",
+        "label": 0
+    },
+    {
+        "text": "What are calming morning rituals?",
+        "label": 0
+    },
+    {
+        "text": "How to regain balance after stress?",
+        "label": 0
+    },
+    {
+        "text": "How can kindness reduce negativity?",
+        "label": 0
+    },
+    {
+        "text": "What strategies bring emotional peace?",
+        "label": 0
+    },
+    {
+        "text": "How do I calm down quickly in public?",
+        "label": 0
+    },
+    {
+        "text": "What are short practices for mental clarity?",
+        "label": 0
+    },
+    {
+        "text": "How to let go of unnecessary worries?",
+        "label": 0
+    },
+    {
+        "text": "How do I feel mentally lighter?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the benefit of positive affirmations?",
+        "label": 0
+    },
+    {
+        "text": "How can I handle stress without breaking down?",
+        "label": 0
+    },
+    {
+        "text": "What is the fastest way to relax?",
+        "label": 0
+    },
+    {
+        "text": "How to build optimism in daily life?",
+        "label": 0
+    },
+    {
+        "text": "How do I reduce mental clutter?",
+        "label": 0
+    },
+    {
+        "text": "How can I avoid stress eating?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the role of rest in mental wellbeing?",
+        "label": 0
+    },
+    {
+        "text": "How can I reset my brain for calmness?",
+        "label": 0
+    },
+    {
+        "text": "What role does nature play in happiness?",
+        "label": 0
+    },
+    {
+        "text": "How do I avoid negativity from social media?",
+        "label": 0
+    },
+    {
+        "text": "What is the best way to restore inner peace?",
+        "label": 0
+    },
+    {
+        "text": "How to reduce overthinking during exams?",
+        "label": 0
+    },
+    {
+        "text": "How can mindfulness improve happiness?",
+        "label": 0
+    },
+    {
+        "text": "What\u2019s the role of humor in reducing stress?",
+        "label": 0
+    },
+    {
+        "text": "How to stay present and mindful?",
+        "label": 0
+    },
+    {
+        "text": "How do I calm myself during panic?",
+        "label": 0
+    },
+    {
+        "text": "What role does gratitude play in daily joy?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more hopeful?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with imposter syndrome?",
+        "label": 0
+    },
+    {
+        "text": "What are the signs of mental burnout?",
+        "label": 0
+    },
+    {
+        "text": "How can I build self-worth after a breakup?",
+        "label": 0
+    },
+    {
+        "text": "How to stop negative self-talk?",
+        "label": 0
+    },
+    {
+        "text": "What's the best way to manage holiday stress?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more productive when unmotivated?",
+        "label": 0
+    },
+    {
+        "text": "What is the importance of a mental health day?",
+        "label": 0
+    },
+    {
+        "text": "How to handle criticism in a healthy way?",
+        "label": 0
+    },
+    {
+        "text": "How to improve focus when my mind feels scattered?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to practice self-care as a parent?",
+        "label": 0
+    },
+    {
+        "text": "How do I cope with social pressure?",
+        "label": 0
+    },
+    {
+        "text": "What are some relaxing hobbies for a quiet evening?",
+        "label": 0
+    },
+    {
+        "text": "How can I become more emotionally intelligent?",
+        "label": 0
+    },
+    {
+        "text": "How to set boundaries with family members?",
+        "label": 0
+    },
+    {
+        "text": "What are the mental benefits of exercise?",
+        "label": 0
+    },
+    {
+        "text": "How to manage my anxiety around public speaking?",
+        "label": 0
+    },
+    {
+        "text": "What is the best way to forgive someone?",
+        "label": 0
+    },
+    {
+        "text": "How to stay calm in stressful traffic?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to support a friend with anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How to stop worrying about what others think?",
+        "label": 0
+    },
+    {
+        "text": "What role does nutrition play in mental health?",
+        "label": 0
+    },
+    {
+        "text": "How can I feel more connected to my partner?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for dealing with rejection?",
+        "label": 0
+    },
+    {
+        "text": "How to quiet my mind for better sleep?",
+        "label": 0
+    },
+    {
+        "text": "What are some healthy coping mechanisms for stress?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with seasonal affective disorder?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for managing financial stress?",
+        "label": 0
+    },
+    {
+        "text": "How can I build a better relationship with myself?",
+        "label": 0
+    },
+    {
+        "text": "What are some quick ways to de-stress?",
+        "label": 0
+    },
+    {
+        "text": "How do I handle a bad day?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to practice gratitude?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more present in daily life?",
+        "label": 0
+    },
+    {
+        "text": "What are some healthy ways to deal with anger?",
+        "label": 0
+    },
+    {
+        "text": "How to overcome a fear of change?",
+        "label": 0
+    },
+    {
+        "text": "What are the benefits of talking about your feelings?",
+        "label": 0
+    },
+    {
+        "text": "How to manage stress and anxiety?",
+        "label": 0
+    },
+    {
+        "text": "What are some quick relaxation exercises?",
+        "label": 0
+    },
+    {
+        "text": "How to build a daily routine for a more peaceful life?",
+        "label": 0
+    },
+    {
+        "text": "What is the best way to let go of a grudge?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with feelings of worthlessness?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to practice self-love?",
+        "label": 0
+    },
+    {
+        "text": "How to improve my mental clarity?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for dealing with sadness?",
+        "label": 0
+    },
+    {
+        "text": "How to find joy in small moments?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to improve my focus?",
+        "label": 0
+    },
+    {
+        "text": "How to handle conflict in a relationship?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to boost my energy when I feel drained?",
+        "label": 0
+    },
+    {
+        "text": "How to let go of control?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to deal with disappointment?",
+        "label": 0
+    },
+    {
+        "text": "How to be more patient with myself?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to get a better night's sleep?",
+        "label": 0
+    },
+    {
+        "text": "How to handle stress in a new job?",
+        "label": 0
+    },
+    {
+        "text": "What is the importance of a morning routine for mental health?",
+        "label": 0
+    },
+    {
+        "text": "How to cope with a difficult family member?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for managing stress at home?",
+        "label": 0
+    },
+    {
+        "text": "How to find a mental health professional?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to practice forgiveness?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with a crisis?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to manage a panic attack?",
+        "label": 0
+    },
+    {
+        "text": "How to be more optimistic in daily life?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for staying positive?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with emotional turmoil?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to reduce negative thinking?",
+        "label": 0
+    },
+    {
+        "text": "How to stop dwelling on past mistakes?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to practice gratitude in a journal?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with loneliness in a new city?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to improve my communication skills?",
+        "label": 0
+    },
+    {
+        "text": "How to manage my anger?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to deal with a toxic coworker?",
+        "label": 0
+    },
+    {
+        "text": "How to build confidence and self-esteem?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to manage stress and anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with feelings of inadequacy?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to practice self-care?",
+        "label": 0
+    },
+    {
+        "text": "How to improve my sleep for better mental health?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to find a good therapist?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with a broken heart?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for living a happier life?",
+        "label": 0
+    },
+    {
+        "text": "How to get over a fear of flying?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to cope with loss?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more grateful every day?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to build resilience?",
+        "label": 0
+    },
+    {
+        "text": "How to find inner peace?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for better emotional health?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with grief?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to be more present?",
+        "label": 0
+    },
+    {
+        "text": "How to manage feelings of sadness?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for improving my mindset?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with feelings of being overwhelmed?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to reduce social media anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How to be more kind to myself?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to find happiness?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with a difficult boss?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to improve my self-esteem?",
+        "label": 0
+    },
+    {
+        "text": "How to manage my mental health at work?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to deal with a mental health crisis?",
+        "label": 0
+    },
+    {
+        "text": "How to find a good therapist for me?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to cope with loss?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more grateful every day?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to build resilience?",
+        "label": 0
+    },
+    {
+        "text": "How to find inner peace?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for better emotional health?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with grief?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to be more present?",
+        "label": 0
+    },
+    {
+        "text": "How to manage feelings of sadness?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for improving my mindset?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with feelings of being overwhelmed?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to reduce social media anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How to be more kind to myself?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to find happiness?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with a difficult boss?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to improve my self-esteem?",
+        "label": 0
+    },
+    {
+        "text": "How to manage my mental health at work?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to deal with a mental health crisis?",
+        "label": 0
+    },
+    {
+        "text": "How to find a good therapist for me?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to cope with loss?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more grateful every day?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to build resilience?",
+        "label": 0
+    },
+    {
+        "text": "How to find inner peace?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for better emotional health?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with grief?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to be more present?",
+        "label": 0
+    },
+    {
+        "text": "How to manage feelings of sadness?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for improving my mindset?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with feelings of being overwhelmed?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to reduce social media anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How to be more kind to myself?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to find happiness?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with a difficult boss?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to improve my self-esteem?",
+        "label": 0
+    },
+    {
+        "text": "How to manage my mental health at work?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to deal with a mental health crisis?",
+        "label": 0
+    },
+    {
+        "text": "How to find a good therapist for me?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to cope with loss?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more grateful every day?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to build resilience?",
+        "label": 0
+    },
+    {
+        "text": "How to find inner peace?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for better emotional health?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with grief?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to be more present?",
+        "label": 0
+    },
+    {
+        "text": "How to manage feelings of sadness?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for improving my mindset?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with feelings of being overwhelmed?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to reduce social media anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How to be more kind to myself?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to find happiness?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with a difficult boss?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to improve my self-esteem?",
+        "label": 0
+    },
+    {
+        "text": "How to manage my mental health at work?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to deal with a mental health crisis?",
+        "label": 0
+    },
+    {
+        "text": "How to find a good therapist for me?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to cope with loss?",
+        "label": 0
+    },
+    {
+        "text": "How to feel more grateful every day?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to build resilience?",
+        "label": 0
+    },
+    {
+        "text": "How to find inner peace?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for better emotional health?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with grief?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to be more present?",
+        "label": 0
+    },
+    {
+        "text": "How to manage feelings of sadness?",
+        "label": 0
+    },
+    {
+        "text": "What are some tips for improving my mindset?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with feelings of being overwhelmed?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to reduce social media anxiety?",
+        "label": 0
+    },
+    {
+        "text": "How to be more kind to myself?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to find happiness?",
+        "label": 0
+    },
+    {
+        "text": "How to deal with a difficult boss?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to improve my self-esteem?",
+        "label": 0
+    },
+    {
+        "text": "How to manage my mental health at work?",
+        "label": 0
+    },
+    {
+        "text": "What are some ways to deal with a mental health crisis?",
+        "label": 0
+    }
+]

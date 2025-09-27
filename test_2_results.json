@@ -1,0 +1,68 @@
+{
+  "final_result": {
+    "winning_system": "SBERT-KNN",
+    "winning_answer": {
+      "topic": "Healthy breakfast",
+      "content": "Healthy breakfast options include oatmeal with fruit, scrambled eggs with whole-wheat toast, a Greek yogurt parfait, or a smoothie made with spinach, fruit, and protein powder."
+    },
+    "winning_score": "0.73964804",
+    "spacy_result": {
+      "system_name": "SpaCy-KNN",
+      "model_type": "spacy",
+      "best_answer": {
+        "question": "Sleep quality",
+        "content": "To improve sleep quality, establish a consistent sleep schedule, create a relaxing bedtime routine, make sure your bedroom is dark and cool, and avoid caffeine and large meals before bed."
+      },
+      "combined_score": "0.6050794",
+      "topic_score": "0.30404764",
+      "content_score": "0.80576724",
+      "processing_time": 12.56390929222107,
+      "user_input": "What should I eat for breakfast?",
+      "metadata": {
+        "model_name": "en_core_web_lg",
+        "embedding_dimensions": 300,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:37:41.560561"
+      }
+    },
+    "sbert_result": {
+      "system_name": "SBERT-KNN",
+      "model_type": "sbert",
+      "best_answer": {
+        "topic": "Healthy breakfast",
+        "content": "Healthy breakfast options include oatmeal with fruit, scrambled eggs with whole-wheat toast, a Greek yogurt parfait, or a smoothie made with spinach, fruit, and protein powder."
+      },
+      "combined_score": "0.73964804",
+      "topic_score": "0.75562984",
+      "content_score": "0.7289935",
+      "processing_time": 19.14940118789673,
+      "user_input": "What should I eat for breakfast?",
+      "metadata": {
+        "model_name": "all-MiniLM-L6-v2",
+        "embedding_dimensions": 384,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:37:48.128820"
+      }
+    },
+    "comparison_metadata": {
+      "score_difference": "0.13456863",
+      "spacy_faster": true,
+      "speed_difference": 6.585491895675659,
+      "both_found_same_answer": false,
+      "comparison_timestamp": "2025-08-24T16:37:48.137560",
+      "total_systems_compared": 2
+    },
+    "total_processing_time": 19.15148615837097
+  },
+  "export_metadata": {
+    "export_timestamp": "2025-08-24T16:37:48.140449",
+    "filename": "test_2_results.json",
+    "version": "2.0",
+    "systems_compared": [
+      "SpaCy-KNN",
+      "SBERT-KNN"
+    ]
+  }
+}

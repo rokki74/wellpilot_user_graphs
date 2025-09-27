@@ -1,0 +1,68 @@
+{
+  "final_result": {
+    "winning_system": "SpaCy-KNN",
+    "winning_answer": {
+      "topic": "Relieving stress",
+      "content": "To relieve stress, try deep breathing exercises, mindfulness meditation, regular physical activity, or spending time on a hobby you enjoy. Getting enough sleep and maintaining a balanced diet can also help."
+    },
+    "winning_score": "0.832952",
+    "spacy_result": {
+      "system_name": "SpaCy-KNN",
+      "model_type": "spacy",
+      "best_answer": {
+        "topic": "Relieving stress",
+        "content": "To relieve stress, try deep breathing exercises, mindfulness meditation, regular physical activity, or spending time on a hobby you enjoy. Getting enough sleep and maintaining a balanced diet can also help."
+      },
+      "combined_score": "0.832952",
+      "topic_score": "0.82335955",
+      "content_score": "0.8393469",
+      "processing_time": 12.601134777069092,
+      "user_input": "Help me relieve stress and anxiety",
+      "metadata": {
+        "model_name": "en_core_web_lg",
+        "embedding_dimensions": 300,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:37:17.110013"
+      }
+    },
+    "sbert_result": {
+      "system_name": "SBERT-KNN",
+      "model_type": "sbert",
+      "best_answer": {
+        "topic": "Relieving stress",
+        "content": "To relieve stress, try deep breathing exercises, mindfulness meditation, regular physical activity, or spending time on a hobby you enjoy. Getting enough sleep and maintaining a balanced diet can also help."
+      },
+      "combined_score": "0.6768775",
+      "topic_score": "0.67580336",
+      "content_score": "0.6775935",
+      "processing_time": 23.435147762298584,
+      "user_input": "Help me relieve stress and anxiety",
+      "metadata": {
+        "model_name": "all-MiniLM-L6-v2",
+        "embedding_dimensions": 384,
+        "dataset_size": 10,
+        "k_neighbors": 3,
+        "timestamp": "2025-08-24T16:37:27.944873"
+      }
+    },
+    "comparison_metadata": {
+      "score_difference": "0.15607452",
+      "spacy_faster": true,
+      "speed_difference": 10.834012985229492,
+      "both_found_same_answer": true,
+      "comparison_timestamp": "2025-08-24T16:37:27.949439",
+      "total_systems_compared": 2
+    },
+    "total_processing_time": 23.440907955169678
+  },
+  "export_metadata": {
+    "export_timestamp": "2025-08-24T16:37:27.953602",
+    "filename": "test_1_results.json",
+    "version": "2.0",
+    "systems_compared": [
+      "SpaCy-KNN",
+      "SBERT-KNN"
+    ]
+  }
+}
