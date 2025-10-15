@@ -22,7 +22,7 @@ from bs4 import BeautifulSoup
 import spacy
 import random
 from playwright.async_api import async_playwright
-from llm.call_ai import Qwen, Llama
+from llm.call_ai import QWEN_LLM, SMOLL_LLM
 import re
 from typing import Dict, List, Optional, Tuple
 import argparse
@@ -492,8 +492,8 @@ class AIProcessor:
     def _initialize_models(self):
         """Initialize AI models"""
         try:
-            self.qwen = Qwen(temperature=0.5, num_predict=1000)
-            self.llama = Llama(temperature=0.3, num_predict=2000)
+            self.qwen = SMOLL_LLM(temperature=0.5, num_predict=1000)
+            self.llama = QWEN_LLM(temperature=0.3, num_predict=2000)
         except Exception as e:
             logger.warning(f"AI models not available: {e}")
     
@@ -1044,4 +1044,5 @@ async def link_crawler(link: str, snippet: Optional[str] = None):
         print("🤖 AI enhancements included")
     
     return result
+
 
