@@ -15,7 +15,6 @@ from urllib.parse import urljoin, urlparse, parse_qs
 from bs4 import BeautifulSoup
 import spacy
 from collections import deque
-from llm.call_ai import Qwen, Llama
 import random
 from playwright.async_api import async_playwright
 from dataclasses import asdict, is_dataclass
@@ -29,6 +28,7 @@ from pydantic import BaseModel
 from crawler_service import link_crawler
 from ollama import AsyncClient
 import aiohttp
+from llm.call_ai import QWEN_LLM, SMOLL_LLM
 
 # Enhanced logging setup
 logging.basicConfig(
@@ -52,7 +52,7 @@ GEMINI_KEY = os.getenv("GEMINI_API_KEY")
 if not GEMINI_KEY:
     raise Exception("GEMINI KEY not set")
 
-qwen_instance = Qwen(temperature=0.1, num_predict=2000)
+qwen_instance = QWEN_LLM(temperature=0.1, num_predict=2000)
 
 async def run_gemma(user_input: str) -> str:
     """Run Gemma operation using the official Ollama AsyncClient."""
@@ -858,5 +858,8 @@ async def web_search(query: str):
             return qwen_instance.ask_Qwen(user_input=query)
         except Exception as e:
             raise Exception(f"Search failed on Gemini, error: {e}")
+
+
+
 
 
