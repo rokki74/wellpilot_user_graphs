@@ -1,7 +1,7 @@
 from langgraph.graph import StateGraph, END, START 
 from typing import TypedDict, Dict, Any, List
 from context_generator import get_model_intent, label_map, chroma_results, hardcoded_intent_checker
-from llm.call_ai import Qwen, Llama
+from llm.call_ai import QWEN_LLM, SMOLL_LLM
 from ground_searcher import web_search, ResContainer, SearchContainer
 import asyncio
 from cleaner import clean_text
@@ -42,18 +42,17 @@ def to_serializable(obj):
 # ---- STATE ----
 class UserIntentAgentState(TypedDict):
     user_input: str
-    qwen_resp: str
-    llama_resp: Any
+    qwen_resp: Any
     final_intent: str
     web_search: str
     context: str
     current_prompt: str
     called_tools: list
     loop_back: bool
-    tool_results: List
+    tool_results: List[Any]
     errors: Dict[Any, Any]
 
-qwen = Qwen(temperature=0.7)
+qwen = QWEN_LLM(temperature=0.7)
 
 @tool
 async def search_delegator_node(query: str) -> str:
@@ -107,80 +106,15 @@ async def context_generator(state: UserIntentAgentState) -> str:
         return "The request may not be health-related, cross check this first then ask them humbly to rephrase with focus on mental wellbeing, nutrition, or fitness if this is true."
     else:
         return topic
-
-tools_arr = [
-    {
-        "type": "function",
-        "function": {
-            "name": "search_delegator_node",
-            "description": "Search a query on the internet",
-            "parameters": {
-                "type": "object",
-                "properties": {
-                    "query": {
-                        "type": "string",
-                        "description": "The query to search on the internet",
-                    },
-                },
-                "required": ["query"],
-            },
-        },
-    }
-]
-
-
-class LLAMA_INSTANCE:
-    def __init__(self, tools: List[Dict]=None, model: str ="llama3.2:1b"):
-        self.tools = tools
-        self.model = model
-        self.max_memory=5
-        self.conversation = [
-            {"role": "system", "content": (
-                "You are a health assistant. "
-                "You are to engage in a conversation with the user giving advice on health, use tools where appropriate"
-            )}
-        ]
-        
-        
-    def call_ollama(self, question: str):
-        new_conversation = {"role": "user", "content": question}
-        self.conversation.append(new_conversation)
-        self.trim_memory()
-        response = ollama.chat(
-                model=self.model,
-                tools=self.tools,
-                messages=self.conversation
-            )
-        
-        self.conversation.append(response["message"])
-        
-        #reduce excess in-memory conversation stored
-        self.trim_memory()
-        return response
-   
-    def reset_memory(self):
-        self.conversation = [
-            {"role": "system", "content": (
-                "You are a health assistant. "
-                "You are to engage in a conversation with the user giving advice on health"
-            )}
-        ]
-        
-    def trim_memory(self):
-        if len(self.conversation) > self.max_memory:
-            logger.info(f"Memory limit ({self.max_memory} length size) exceeded for llm instance, triming...")
-            system_prompt = self.conversation[0]
-            self.conversation = [system_prompt] + self.conversation[-self.max_memory]          
     
-#A single llama instance
-llama_instance = LLAMA_INSTANCE(tools=tools_arr)
+qwen_instance=QWEN_LLM()
 
 # ---- SIMPLIFIED LLAMA NODE ----
 async def llama_resp_node(state: UserIntentAgentState) -> UserIntentAgentState:
     
-    response = llama_instance.call_ollama(question=state["current_prompt"])
-    state["llama_resp"] = response["message"]
-    logger.info(f"llama resp: {state["llama_resp"]}")
+    response = qwen_instance.call_ollama(question=state["current_prompt"])
+    state["qwen_resp"] = response["message"]
+    logger.info(f"qwen resp: {state["qwen_resp"]}")
     if "tool_calls" in response["message"] or "ToolCall" in response["message"]:
         state["loop_back"] = True
     else:
@@ -191,7 +125,7 @@ async def llama_resp_node(state: UserIntentAgentState) -> UserIntentAgentState:
 # ---- TOOL CALLER ----
 async def tool_caller(state: UserIntentAgentState) -> UserIntentAgentState:
     
-    tool_obj = state["llama_resp"].get("tool_calls", [])[0]
+    tool_obj = state["qwen_resp"].get("tool_calls", [])[0]
     tool_name = tool_obj.function.name
     arguments = tool_obj.function.arguments
     print("Tool called")
@@ -225,8 +159,8 @@ async def tool_caller(state: UserIntentAgentState) -> UserIntentAgentState:
         "output": tool_res,
     }
     
-    state["tool_results"] = state["tool_results"].append(this_tool)
-    followup_prompt = f"""The tool returned: {state["last_tool_result"]}.
+    state["tool_results"].append(this_tool)
+    followup_prompt = f"""The tool returned: {tool_res}.
 Now, based on this result, provide a final answer to the user's question: {state["user_input"]}
 """
 
@@ -234,13 +168,13 @@ Now, based on this result, provide a final answer to the user's question: {state
     state["current_prompt"] = followup_prompt
     logger.info(f"CURRENT PROMPT: {state["current_prompt"]}")
     
-    response = llama_instance.call_ollama(question=state["current_prompt"])
+    response = qwen_instance.call_ollama(question=state["current_prompt"])
     
-    state["llama_resp"] = to_serializable(response["message"])
+    state["qwen_resp"] = to_serializable(response["message"])
     
     state.setdefault("called_tools", []).append(this_tool)
     state["last_tool_result"] = tool_res
-    if "tool_calls" not in state["llama_resp"] or this_tool in state["called_tools"]:
+    if "tool_calls" not in state["qwen_resp"] or this_tool in state["called_tools"]:
        state["loop_back"] = False
     else:
         state["loop_back"]= True
@@ -249,7 +183,7 @@ Now, based on this result, provide a final answer to the user's question: {state
 
 # ---- LOOP BACK NODE ----
 async def loop_back_node(state: UserIntentAgentState) -> tuple[UserIntentAgentState, str]:
-    if state.get("loop_back") and "tool_calls" in state["llama_resp"]:
+    if state.get("loop_back") and "tool_calls" in state["qwen_resp"]:
         # call the tool
         state = await tool_caller(state)
         
@@ -270,27 +204,27 @@ async def head_agent_node(state: UserIntentAgentState) -> UserIntentAgentState:
 Now, based on this result, provide a final answer to the user's question: {state["user_input"]}
 """
 
-    llama_instance2 = LLAMA_INSTANCE()
-    state["llama_resp"] = llama_instance2.call_ollama(question=state["current_prompt"])
-    logger.info(f"🏁 Final response: {state.get('llama_resp', 'No response')}")
+    qwen_instance2 = QWEN_LLM()
+    state["qwen_resp"] = qwen_instance2.call_ollama(question=state["current_prompt"])
+    logger.info(f"🏁 Final response: {state.get('qwen_resp', 'No response')}")
     return state
 
 # ---- BUILD GRAPH ----
 workflow = StateGraph(UserIntentAgentState)
 workflow.add_node("intent_finder_node", intent_finder_node)
-workflow.add_node("llama_resp_node", llama_resp_node)
+workflow.add_node("qwen_resp_node", qwen_resp_node)
 workflow.add_node("loop_back_node", loop_back_node)
 workflow.add_node("head_agent", head_agent_node)
 
 workflow.add_edge(START, "intent_finder_node")
 workflow.add_edge("intent_finder_node", "llama_resp_node")
-workflow.add_edge("llama_resp_node", "loop_back_node")
+workflow.add_edge("qwen_resp_node", "loop_back_node")
 
 workflow.add_conditional_edges(
     "loop_back_node",
     loop_back_condition,
     {
-    "continue": "llama_resp_node",
+    "continue": "qwen_resp_node",
      "done": "head_agent"
      }
 )
@@ -304,7 +238,7 @@ async def main():
     input_state = {
         "user_input": "find for me the best natural nutritious foods or intakes for body and bone growth",
         "qwen_resp": "",
-        "llama_resp": "",
+        "qwen_resp": "",
         "final_intent": "",
         "web_search": {},
         "context": "",
@@ -312,7 +246,7 @@ async def main():
         "errors": {},
         "called_tools": [],
         "loop_back": False,
-        "last_tool_result": None
+        "tool_results": []
     }
     
     logger.info("🚀 Starting health assistant workflow...")
@@ -323,7 +257,7 @@ async def main():
     logger.info("="*50)
     logger.info(f"User Input: {final_state['user_input']}")
     logger.info(f"Intent: {final_state['final_intent']}")
-    logger.info(f"Response: {final_state['llama_resp']}")
+    logger.info(f"Response: {final_state['qwen_resp']}")
     if final_state.get('errors'):
         logger.info(f"Errors: {final_state['errors']}")
     logger.info("="*50)
@@ -332,3 +266,4 @@ async def main():
 
 if __name__ == "__main__":
     final_state = asyncio.run(main())
+
