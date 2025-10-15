@@ -1,121 +1,167 @@
-from ollama import AsyncClient
+from typing import List, Dict, Callable
 import logging
-from cleaner import clean_text
+import ollama
+from langchain_core.tools import tool
 import os
-import requests
-from typing import Optional, List
-from pydantic import Field, SecretStr
-from langchain_core.language_models import LLM
-from pydantic import PrivateAttr
-import httpx
-from dotenv import load_dotenv
-
-load_dotenv()
-
+from multiprocessing import Process, Queue
+from ground_searcher import web_search, ResContainer, SearchContainer
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-class Llama:
-    def __init__(self, model:str="llama3.2:1b", temperature:float=0.7, num_predict: int=2000):
-        self.model=model
-        self.temperature=temperature
-        self.num_predict=num_predict
-        self.client = AsyncClient()
-        
-    async def prompt_llama_once(self, user_input: str) -> str:
-        """Run Llama once and return the full response (non-streaming)."""
-        try:
-            
-            response = await self.client.generate(
-                model=self.model,
-                prompt=user_input,
-                options={
-                    "temperature": self.temperature,
-                    "num_predict": self.num_predict
-                }
-            )
-            return response.get("response", "")
-        except Exception as e:
-            logger.error(f"Llama operation failed: {e}")
-            raise
+@tool
+def add_two_numbers(a: int, b: int) -> int:
+    """
+    A function that takes in two numbers and returns their sum.
 
+    Args:
+        a (int): The first number.
+        b (int): The second number.
 
-    async def prompt_llama_stream(self, user_input: str):
-        """Run Llama and stream the response chunk by chunk (async generator)."""
-        try:
-            result=[]
-            async for part in await self.client.generate(
-                model=self.model,
-                prompt=user_input,
-                stream=True,
-                options={
-                    "temperature": self.temperature,
-                    "num_predict": self.num_predict
-                }
-            ):
-                #yield part{"response"}
-              result.append(part["response"])
-            return "".join(result)
-        except Exception as e:
-            logger.error(f"Llama operation failed: {e}")
-            raise
+    Returns:
+        int: The sum of a and b.
+    """
+    return a + b
 
-
-        #     async for chunk in prompt_llama_stream(user_prompt):
-        #         print(chunk, end="", flush=True)
-        #     end_time=time.perf_counter()
-        #     time_taken=end_time-start
-        #     print(f"Time taken for resp: {time_taken}")
-        #     print()
-        # else:
-        #     print("Llama's Response (full):")
-        #     start=time.perf_counter()
-        #     response = await prompt_llama_once(user_prompt)
-        #     print(response)
-
-class Gemma:
-    def __init__(self, model:str="gemma3", temperature:float=0.7, num_predict:int=2000):
-        self.temperature=temperature
-        self.model=model
-        self.num_predict=num_predict
-        self.client = AsyncClient()
+@tool
+async def search_delegator_node(query: str) -> str:
+    """
+    Search for health-related information.
+    """
+    logger.info(f"🔍 SEARCH TOOL CALLED with query: '{query}'")
     
-    async def run_gemma(self, user_input: str) -> str:
-        try:
-            response = await self.client.generate(
-                model=self.model,
-                prompt=user_input,
-                options={
-                    "temperature": self.temperature,
-                    "num_predict": self.num_predict
-                }
-            )
-            return response.get("response", "")
-        except Exception as e:
-            logger.error(f"Gemma operation failed: {e}")
-            raise
-
-class Qwen:
-    def __init__(self, model:str="qwen2:0.5b", temperature:float=0.7, num_predict:int=2000):
-        self.temperature=temperature
-        self.model=model
-        self.num_predict=num_predict
-        self.client = AsyncClient()
+    try:
+        result = await web_search(query=query)
+        if result:
+            return result
+        else:
+            logger.warning("Cannot search>>")      
+    except:
+        return "Could not search the web right now"
     
-    async def ask_Qwen(self, user_input: str) -> str:
-        try:
-            response = await self.client.generate(
-                model=self.model,
-                prompt=user_input,
-                options={
-                    "temperature": self.temperature,
-                    "num_predict": self.num_predict
-                }
-            )
-            return response.get("response", "")
-        except Exception as e:
-            logger.error(f"Qwen operation failed: {e}")
-            raise        
 
-    
+# ✅ Register all tools here for easier management
+tool_registry: Dict[str, Callable] = {
+    "add_two_numbers": add_two_numbers,
+    "search_delegator_node": search_delegator_node
+}
+
+# JSON schema for Ollama
+tools_arr = [
+    {
+        "type": "function",
+        "function": {
+            "name": "add_two_numbers",
+            "description": "Adds two numbers and returns their sum.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "a": {"type": "number", "description": "The first number"},
+                    "b": {"type": "number", "description": "The second number"},
+                },
+                "required": ["a", "b"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "search_delegator_node",
+            "description": "Search a query on the internet",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "query": {
+                        "type": "string",
+                        "description": "The query to search on the internet",
+                    },
+                },
+                "required": ["query"],
+            },
+        },
+    }
+]
+
+
+class BaseOllamaLLM:
+    def __init__(self, model: str, tools: List[Dict] = None, thinking: bool = False):
+        self.model = model
+        self.tools = tools or []
+        self.thinking = thinking
+        self.max_memory = 10
+        self.conversation = [
+            {
+                "role": "system",
+                "content": (
+                    "You are a health assistant. "
+                    "You are to engage in a conversation with the user giving advice on health, "
+                    "and use tools where appropriate."
+                )
+            }
+        ]
+
+    # ---------- Utility ----------
+    def trim_memory(self):
+        if len(self.conversation) > self.max_memory:
+            logger.info(f"Memory limit exceeded, trimming conversation history...")
+            system_msg = self.conversation[0]
+            self.conversation = [system_msg] + self.conversation[-self.max_memory:]
+
+    def reset_memory(self):
+        self.conversation = [self.conversation[0]]
+
+    # ---------- Core ----------
+    def call_ollama(self, question: str):
+        self.conversation.append({"role": "user", "content": question})
+        self.trim_memory()
+
+        response = ollama.chat(
+            model=self.model,
+            tools=self.tools,
+            messages=self.conversation,
+            think=self.thinking
+        )
+
+        message = response.get("message", {})
+        self.conversation.append(message)
+
+        # ✅ Handle tool calls manually
+        if "tool_calls" in message:
+            for call in message["tool_calls"]:
+                fn_name = call["function"]["name"]
+                args = call["function"]["arguments"]
+
+                logger.info(f"Tool call detected → {fn_name}({args})")
+
+                if fn_name in tool_registry:
+                    #result = tool_registry[fn_name](**args)
+                    result = tool_registry[fn_name].invoke(args)
+                    logger.info(f"Result from {fn_name}: {result}")
+
+                    # Append result back to conversation
+                    self.conversation.append({
+                        "role": "tool",
+                        "name": fn_name,
+                        "content": str(result)
+                    })
+
+                    # Ask the model to continue with the result
+                    followup = ollama.chat(
+                        model=self.model,
+                        messages=self.conversation
+                    )
+                    self.conversation.append(followup["message"])
+                    return followup
+
+        # No tool call, return normal response
+        logger.info("No tool call, returning normal response")
+        return response
+
+class SMOLL_LLM(BaseOllamaLLM):
+    def __init__(self, tools=None):
+        super().__init__(model="smollm2:360m", tools=None)
+
+
+class QWEN_LLM(BaseOllamaLLM):
+    def __init__(self, tools=None):
+        super().__init__(model="qwen3:0.6b", tools=tools, thinking=True)
